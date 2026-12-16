@@ -1,0 +1,52 @@
+question	expected_passage	top_three	expected_rank
+The Versa is back with a pulsation after two sets of rotors. What else can wobble?	versa-hub	versa-hub;drag-after-reapplication;piston-location	1
+The hot wheel spins freely until I press and release the brake again. Why?	drag-after-reapplication	drag-after-reapplication;brake-heat;wipers-drag	1
+Truck pulls left with my foot off the pedal. Why would the rear parking brake matter?	pull-parking-lever	pull-parking-lever;silverado-bleeders;s10-assisted-pedal	1
+Why won't my Silverado rear calipers bleed after I swapped them?	silverado-bleeders	silverado-bleeders;torque-conflict;brake-travel	1
+Bronco is grinding even though the outside pad looks fine.	bronco-hidden-friction	bronco-hidden-friction;toyota-first-movement;can-spur	1
+Charger has a long pedal. How do I tell whether the shoes are coming in late?	charger-travel	charger-travel;brake-travel;bubbles-at-adapter	1
+My S10 pedal is firm with the engine off and goes to the floor when I start it.	s10-assisted-pedal	s10-assisted-pedal;stop-lamp-start;charger-travel	1
+I keep getting bubbles in the hose on just one wheel. Could it be my adapter?	bubbles-at-adapter	bubbles-at-adapter;s10-assisted-pedal;pull-parking-lever	1
+Why can't I get any fluid out of the bleeder at one wheel?	dry-bleed-screw	dry-bleed-screw;pull-parking-lever;bubbles-at-adapter	1
+Combination valve still leaks at the switch after changing O-rings.	valve-terminal	valve-terminal;piston-entry-resistance;pcv-flow-path	1
+Can the booster hold vacuum but still give a hard pedal?	booster-reserve	booster-reserve;reservoir-grommet;s10-assisted-pedal	1
+Left turns cause a scrape, but my pads are good.	scrape-on-turn	scrape-on-turn;drag-after-reapplication;pull-parking-lever	1
+Chirp after driving downhill goes away when I touch the brakes.	chirp-after-descent	chirp-after-descent;charger-travel;astro-pump	1
+Both sensors have similar resistance but the right front speed reads zero.	abs-substitute	abs-substitute;can-spur;silverado-bleeders	1
+Why does the speedometer keep moving after I've stopped?	speed-after-stop	speed-after-stop;torque-conflict;bubbles-at-adapter	1
+Why would my BMW brakes drag when I use the wipers?	wipers-drag	wipers-drag;charger-travel;drag-after-reapplication	1
+No brake lights and stuck in park. Are these related?	stop-lamp-start	stop-lamp-start;ls-oil-trail;drag-after-reapplication	1
+The Astro lost steering and brake assist even though the pulley turns.	astro-pump	astro-pump;memory-steer;pull-parking-lever	1
+Subaru pulls after a new rack. Did the shop mess up?	subaru-rack	subaru-rack;versa-hub;steering-ehps-noise	1
+It pulls only under braking and the caster was fine on the rack.	moving-control-arm	moving-control-arm;subaru-rack;silverado-bleeders	1
+It darts on bumps after lowering. Static toe is fine.	toe-through-travel	toe-through-travel;memory-steer;moving-control-arm	1
+Why did measured caster change after I put cargo in the truck?	truck-frame-angle	truck-frame-angle;tire-pull;silverado-bleeders	1
+How do I separate rod and piston differences from deck height?	piston-location	piston-location;engine-part-condition;cylinder-finish-geometry	1
+GM truck looks like a rear main seal leak. Where else can the oil come from?	ls-oil-trail	ls-oil-trail;reservoir-grommet;repair-induced-oil-loss	1
+No click from the new Ram compressor even though there's power.	ram-no-click	ram-no-click;hvac-new-compressor;hvac-clutch-boundary	1
+If my Honda clutch clicks with a relay substitute, what does that prove?	element-relay	element-relay;hvac-clutch-boundary;hvac-variable-displacement	1
+How can the EVAP smoke test pass and miss the purge valve?	purge-bypassed	purge-bypassed;moving-control-arm;valve-terminal	1
+CAN termination looks right but one module won't talk.	can-spur	can-spur;drag-after-reapplication;lug-interfaces	1
+I have battery power at the ECU but still no communication.	ecu-wake	ecu-wake;can-spur;steering-eps-intermittent	1
+P0335 and missing teeth in the crank waveform during cranking.	crank-pattern	crank-pattern;abs-substitute;can-spur	1
+How do I tell where the voltage drop is on the battery cable lug?	lug-interfaces	lug-interfaces;steering-eps-intermittent;ecu-wake	1
+New A/C compressor stuck clutch power feed no pressure rise	hvac-new-compressor	hvac-new-compressor;ram-no-click;hvac-clutch-boundary	1
+A/C relay clutch clicks does compressor pump	hvac-clutch-boundary	element-relay;hvac-clutch-boundary;hvac-new-compressor	2
+Static A/C pressure proves correct refrigerant charge mass	hvac-charge-evidence	hvac-charge-evidence;hvac-idle-cooling;memory-steer	1
+Variable displacement compressor pressure temperature live data command	hvac-variable-displacement	hvac-variable-displacement;hvac-clutch-boundary;hvac-idle-cooling	1
+A/C warm in traffic cooler at road speed condenser airflow	hvac-idle-cooling	hvac-idle-cooling;ls-oil-trail;hvac-charge-evidence	1
+Highway vibration wheel balanced centering rim runout	wheel-vibration	wheel-vibration;steering-mechanical-binding;toyota-first-movement	1
+Tire pull after alignment lateral force tire position	tire-pull	tire-pull;steering-return-pull;wheel-vibration	1
+Reuse piston rod cracks heat pin ring groove inspection	engine-part-condition	engine-part-condition;rebuild-part-identity;ring-groove-oil-control	1
+Piston will not enter bore ring compressor escapes resistance	piston-entry-resistance	piston-entry-resistance;ring-gap-context;engine-part-condition	1
+Carburetor clean outside idle passages restriction	carburetor-idle-passages	carburetor-idle-passages;dry-bleed-screw;bronco-hidden-friction	1
+Engine upside down cylinder piston rod bearing identity	rebuild-part-identity	rebuild-part-identity;engine-part-condition;piston-entry-resistance	1
+Fresh crosshatch proves bore roundness taper geometry	cylinder-finish-geometry	cylinder-finish-geometry;steering-return-pull;piston-entry-resistance	1
+Oil consumption pinched ring groove expander overlap	ring-groove-oil-control	ring-groove-oil-control;ring-gap-context;engine-part-condition	1
+Piston ring gap specific bore application glowing exhaust break-in	ring-gap-context	ring-gap-context;piston-entry-resistance;cylinder-finish-geometry	1
+Throttle deposits weak acceleration rough idle	throttle-deposit-scope	throttle-deposit-scope;hvac-idle-cooling;carburetor-idle-passages	1
+Oil loss seizure after cooler fitting repair	repair-induced-oil-loss	repair-induced-oil-loss;ls-oil-trail;hvac-idle-cooling	1
+Spark present misfire greater ignition demand cap rotor leads	misfire-ignition-demand	misfire-ignition-demand;ecu-wake;scrape-on-turn	1
+Drivable running car excludes fuel pump misfire	misfire-drivability-shortcut	misfire-drivability-shortcut;steering-architecture;steering-idle-effort	1
+PCV crankcase ventilation inlet outlet flow	pcv-flow-path	pcv-flow-path;dry-bleed-screw;trailblazer-flow	1
+Head gasket reuse retorque exact application product	gasket-application-boundary	gasket-application-boundary;engine-part-condition;ring-groove-oil-control	1

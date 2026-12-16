@@ -1,8 +1,8 @@
 # A/C request, relay output, clutch click and cooling
 
 Historical source: `a7-field-notes-b5e9fd3`, Car Wizard shorter captioned cut and
-bench demonstrations recorded in the pinned note. The full YouTube cut remains
-unreviewed.
+bench demonstrations recorded in the pinned note. The longer YouTube transcript was
+reviewed separately in [the later source record](../videos/youtube-bVYUzp8QQ0M.md).
 
 In that conventional-clutch demonstration, controlled relay substitution engaged
 the clutch. Bench examples separated a failed coil from mechanical compressor

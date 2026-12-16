@@ -1,56 +1,25 @@
-# Source identity, review and retrieval
+# Source identity and review
 
-sources/videos owns 195 canonical atomic video IDs; playlist manifests own their
-positions. The unchanged check_sources.py checks topology and blocks playlist-
-wide synthesis. A5 partial review notes retain their cited identities and original
-states; they are neither additional reviewed video records nor indexed evidence.
+Use the [current source lists](sources/README.md) for coverage. Earlier reports, the A4 audit, A7 history, and conversion counts are dated snapshots.
 
-catalog.tsv is explicit eligibility. acquisitions.tsv records a separate pinned
-pass: 26 A1 targets, 14 captions acquired, 12 unavailable, reviewed=false. No raw
-captions/bootstrap chunks are copied. Title material stays in _legacy/.
+## One record per video
 
-Only individually inspected page/scoped-extract/transcript/video states with
-eligible=true, matching receipts and digests can support approved passages. The
-2026-10-08 pass admitted ten document/incident/historical-note scopes and twelve
-passages. The 2026-10-12 HVAC/wheel pass adds four scopes and seven passages:
-fourteen admitted scopes and nineteen passages at that stage. A7 branch notes are
-preserved in hvac/history; their original review states remain historical.
-The subsequent A1 pass reviews fourteen stored caption tracks: thirteen full-
-acquired-text passes and one partial pass. Twelve videos are explicitly eligible;
-the transmission-support demonstration and partial engine-size track are excluded.
-Two maker-text scopes and thirteen new passages bring totals to twenty-eight
-admitted scopes and thirty-two passages. Partial/metadata-only sources remain
-ineligible. A reviewed companion document does not upgrade a video.
+Each `sources/videos/youtube-<id>.md` contains a source link, membership links, review, then metadata. Each manifest records every occurrence of the ID. Matching URL lists preserve the order used for validation. Brakes II positions are the curated A5 list. The A4, engine sensor and wiring collections use local names in the same schema. They do not claim remote playlist identities.
 
-reviews.tsv binds ID, local reviewed-artifact digest, scope, edition, location,
-citation, date/basis and digested review note. Digests bind local paraphrase and
-attestation bytes, not immutable remote webpage snapshots. passages.tsv binds
-approved source IDs, content digest, status/scope and citations. Reading an old
-review note is not a new video replay. Review is an attestation, not cryptographic
-proof of reading; an editor of data and receipts can forge it. Review is still needed.
+The atomic validator checks metadata, forward membership and review states. The checked Ithon verifier also compares ordered URLs, reverse membership, catalog paths and the synthesis blocks. Original title hints and boundary flags stay intact. The separate review relevance field records decisions about mixed subjects. Review status measures transcript coverage. Five transcript gaps also have observations from individual timeline preview images, explicitly marked and ineligible.
 
-Retrieval validates atomic topology plus admission and indexes only listed
-passages. tests/, _legacy/, _work/, examples/, reports/, .git/ and _ithon/ are
-excluded, including resolved symlink targets and outside-root paths. Verification
-is read-only. admit.pi is explicit author attestation after inspection, not an
-ingestion/review algorithm. reconcile.pi is a one-time pinned import, not a service.
+## Text provenance
 
-Specification approval is separate: exact procedure/context, current OEM/licensed
-authority and receipt, no conflict and independent unit check. Real approvals are
-empty. Qualitative source approval supplies no service numbers. Controlled answer
-composition is not a general free-prose safety filter. See specifications/README.md.
+[transcript-reviews.tsv](sources/transcript-reviews.tsv) binds each reading to its ID, source, extent, language, text fingerprint and digested note. The verification limits differ by source.
 
-The admissions.tsv inputs and admit.pi describe the pinned 2026-10-08 one-time
-attestation. They are not a current ingestion service: running that old writer
-would replace later receipts/passages. The 2026-10-12 pass explicitly appends to
-catalog.tsv, reviews.tsv and passages.tsv after inspection, preserving older
-receipts. Validation and retrieval remain read-only. New component-maker extracts
-are qualitative guidance; no OEM/current-service authority is assigned to them.
+- Fourteen A1 acquisitions remain pinned to `e051201d29f6f0993d1541173d57aed305449ac3`. The verifier reads each original git object and recomputes its artifact and caption hashes. The acquisition table records the original attempt, including the twelve misses. The partial CJ Pony Parts record retains this receipt and records a second incomplete text check separately.
+- A `web-text` receipt gives the actual source URL in `acquisition_path`. The record binds the URL to the video ID directly or through the publisher’s video thumbnail. The extracted text was trimmed and stored temporarily with a final LF. The SHA-256 includes that LF. The character count excludes it. The archived-artifact field is empty because these texts are not redistributed. Checks compare the declared fingerprint, extent and source against the canonical record. They do not refetch a mutable site, reconstruct unavailable bytes or prove the review took place.
+- `transcript-reviewed` means all available text was read. `partial` means material is missing or too fragmentary to rely on. No reading establishes continuous playback or that every utterance was captured. Chapter times, when available, are locating aids. `metadata-only` records have no usable transcript. Missing and partial texts are ineligible.
 
-For canonical videos, catalog status must equal the record's metadata status.
-transcript-reviews.tsv binds per-ID reading to the pinned acquisition object and
-artifact/caption digests, language, generation metadata and review note. The
-validator reads archived captions only for provenance; raw text never enters the
-index. Caption digests include one appended LF after UTF-8 encoding of stored text.
-Unknown timed coverage cannot be relabeled complete; playlist synthesis remains
-blocked. The unchanged atomic validator still owns membership/metadata checks.
+## Retrieval and repair authority
+
+[catalog.tsv](sources/catalog.tsv) controls eligibility. The [review receipts](sources/reviews.tsv) identify the admitted scope, source edition and location, date, citation, basis and local SHA-256 hashes. Only explicitly listed, separately digested [passages](sources/passages.tsv) enter retrieval. Original captions and complete video records stay out. The historical admissions and `admit.pi` describe an earlier import. Running that writer would replace subsequent work.
+
+Validation is read-only. Tests, archives, work files, examples, reports, Git internals, compiler checkout and resolved symlink targets there are excluded. A consistent set of editable hashes does not establish truth or prove that a repair worked.
+
+[Specification approval](specifications/README.md) separately requires the exact operation and configuration, current OEM or licensed evidence, no conflict and an independent unit check. No real service specification was approved here. The composition gate does not police free prose.

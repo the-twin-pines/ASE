@@ -1,5 +1,27 @@
 # Soft Brakes? Pedal to the Floor? 5 Common Car Brake Problems to Check!
 
+[Watch on YouTube](https://www.youtube.com/watch?v=0Cf8mJ83buo) · 1A Auto: Repair Tips & Secrets Only Mechanics Know · 5:04
+[Brakes · 167](../playlists/youtube-PLsL28no_u_qSN_m4HWRO7y5S3ebMUksYy.md)
+
+**Transcript reviewed** · [Publisher transcript](https://www.1aauto.com/soft-brakes-pedal-to-the-floor-5-common-car-brake-problems-to-check/video/52986) · 2026-12-16
+Timing and images unverified. [Image identifying the video](https://content.1aauto.com/180/0Cf8mJ83buo.jpg).
+
+## Individual-pass summary
+
+A soft pedal prompts Andy to inspect the hydraulic circuit and wheel hardware. The clearest positive finding is uneven freedom of movement within one front caliper bracket.
+
+## Diagnostic trace
+
+He starts at the reservoir, follows lines and hoses to the wheels and points out leak sites around piston boots and inside drums. He discusses excess shoe clearance, then compares the guides on one front caliper. Its upper slide moves. The lower slide stays fixed. He also calls attention to corrosion on the inboard face of a rotor that can look fine from outside.
+
+## Transferable lessons
+
+Check the two slide positions independently and compare opposing pad and rotor faces. Movement at one end can mask a bound guide at the other. Interpret low reservoir level alongside lining wear and piston extension as well as evidence of fluid loss.
+
+## Verification notes
+
+No pedal response after freeing the guide is reported. Establish whether the travel reflects mechanical clearance, compressible air or pressure loss before blaming one stuck slide. The closing discussion of master leakage into the booster describes a possibility only.
+
 ## Source metadata
 
 ```json
@@ -18,9 +40,9 @@
     "diagnosis-inspection-general"
   ],
   "relevance_status": "active",
-  "review_status": "metadata-only",
-  "review_basis": null,
-  "reviewed_at": null,
+  "review_status": "transcript-reviewed",
+  "review_basis": "1A Auto publisher transcript matched by video ID · entire available text read · images and timed completeness unverified",
+  "reviewed_at": "2026-12-16",
   "playlist_memberships": [
     {
       "playlist_id": "PLsL28no_u_qSN_m4HWRO7y5S3ebMUksYy",
@@ -35,26 +57,14 @@
     "repository": "the-twin-pines/ASE",
     "commit": "803ccc4589cac6429072c0198db8f6545cebc581",
     "merged_at": "2026-09-05"
+  },
+  "text_source": {
+    "url": "https://www.1aauto.com/soft-brakes-pedal-to-the-floor-5-common-car-brake-problems-to-check/video/52986",
+    "caption_sha256": "ee8ef5698cc4351a7a1572c321146637a29f1111db793eacff220a330f94aa88",
+    "caption_characters": 4627,
+    "language": "en",
+    "pass_state": "full-acquired-text-reviewed",
+    "publisher_image": "https://content.1aauto.com/180/0Cf8mJ83buo.jpg"
   }
 }
 ```
-
-## Review state
-
-The `review_status` field in the source metadata is authoritative. This import created the record as `metadata-only`.
-
-## Individual-pass summary
-
-_Not yet written. This record currently contains playlist metadata only. Do not infer the video's content from its title._
-
-## Diagnostic trace
-
-_Not available until the video or a complete transcript is reviewed._
-
-## Transferable lessons
-
-_Not available until review._
-
-## Verification notes
-
-_Record vehicle-specific claims, disputed claims, omissions, and service-information checks here during review._
