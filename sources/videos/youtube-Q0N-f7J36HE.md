@@ -1,5 +1,29 @@
 # Installing a piston into a cylinder
 
+[Watch on YouTube](https://www.youtube.com/watch?v=Q0N-f7J36HE) · Justin Miller · 4:57
+[ASE ENGINES A1 · 5](../playlists/youtube-PLsL28no_u_qTMnCGZzthq88dzpxOuThHm.md)
+
+**Transcript reviewed** · [Archived caption provenance](../transcript-reviews.tsv) · 2026-12-16
+Timing and images unverified.
+
+## Individual-pass summary
+
+The demonstration starts with a piston already matched to a measured cylinder. The critical moment is when each ring leaves the compressor and enters the bore. A gap at the deck can let one edge spring outward even though the band initially captured every ring.
+
+## Diagnostic trace
+
+The presenter identifies the piston mark and journal, protects the crank from the projecting rod bolts, and checks the band’s orientation. He looks for a ring end at the band split and checks whether a bent tool leaves the bottom edge lifted. An escaped ring calls for withdrawing and resetting the assembly before further force can break it.
+
+Once the piston is started, attention shifts underneath to whether the bearing shell stayed seated. He describes checking journal clearance and turning the crank after each rod is secured.
+
+## Transferable lessons
+
+Record when resistance first appears. A snag at the deck directs attention to ring containment. New binding after the cap is secured directs attention to that rod, its shell, orientation and clearance. Comparing rotation before and after adding one assembly limits how much needs to be reopened.
+
+## Verification notes
+
+The narration describes the clearance and rotation checks conditionally. It supplies no verified clearance or final free-rotation result. Orientation marks, ring positions, lubricant, cap hardware and tightening requirements depend on the actual parts. Tool condition and ring entry were not inspected visually.
+
 ## Source metadata
 
 ```json
@@ -19,8 +43,8 @@
   ],
   "relevance_status": "active",
   "review_status": "transcript-reviewed",
-  "review_basis": "stored caption text individually reviewed; pinned e051201d29f6f0993d1541173d57aed305449ac3; visual/timed coverage unverified",
-  "reviewed_at": "2026-10-12",
+  "review_basis": "Full stored text reread at e051201d29f6f0993d1541173d57aed305449ac3. No timed or visual verification.",
+  "reviewed_at": "2026-12-16",
   "playlist_memberships": [
     {
       "playlist_id": "PLsL28no_u_qTMnCGZzthq88dzpxOuThHm",
@@ -38,26 +62,3 @@
   }
 }
 ```
-
-## Review state
-
-Full acquired caption text reviewed; original-video timed coverage and visuals remain unverified.
-
-See [the individual pass receipt](../transcript-reviews.tsv) and
-[review boundaries](../reviewed/a1-caption-pass.md). Original playlist metadata is preserved.
-
-## Individual-pass summary
-
-The demonstration prepares matched pistons/bores, protects adjacent surfaces and seats the ring compressor against the block. If a ring escapes during entry, the narrator stops and restarts rather than driving it harder.
-
-## Diagnostic trace
-
-Preparation → ring containment → entry → clearance check → rotation.
-
-## Transferable lessons
-
-Check for interference after each added assembly.
-
-## Verification notes
-
-Orientation, gap positions, lubricant, bearing clearance and torque are application-specific. Tool/part images were not inspected.

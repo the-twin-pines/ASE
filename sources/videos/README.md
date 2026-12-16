@@ -1,11 +1,7 @@
-# Atomic video sources
+# Individual video records
 
-Each `youtube-<video-id>.md` file is the canonical record for one video. Do not create a second record because the same video appears in another playlist or coverage bucket; add another membership or coverage value to the existing record.
+[Browse the source lists](../README.md) or [find a case by symptom](../diagnosis.md).
 
-A `metadata-only` record is intentionally incomplete and must not be indexed as a reviewed summary.
+Each YouTube ID has one record. Its summary, diagnostic sequence, inferences and outcome limits are separate. A record may belong to several lists.
 
-A transcript-reviewed record requires an individual source-grounded note and a
-matching [caption provenance receipt](../transcript-reviews.tsv). Retrieval uses
-only separately approved passages, not the complete record or raw captions.
-`partial` never becomes eligible merely because all available text was read.
-Stored-text review does not establish video playback or timed coverage.
+The source metadata at the end preserves the original title, duration, topic hints and review status. The [review table](../transcript-reviews.tsv) records text provenance. Only [approved extracts](../passages.tsv) can support retrieval. A partial text, a preview image or a title cannot qualify a video for that index.

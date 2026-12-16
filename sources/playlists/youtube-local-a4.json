@@ -1,0 +1,497 @@
+{
+  "source_kind": "local-collection",
+  "platform": "youtube",
+  "playlist_id": "local-a4",
+  "playlist_title": "A4 alignment and steering",
+  "url": null,
+  "snapshot": {
+    "entry_count": 37,
+    "unique_video_count": 37,
+    "metadata_commit": "2ec8f4a9ae24a1cc68e4b67d14710b15ca22e71b",
+    "source_path": "sources/alignment-video-audit.md",
+    "scope": "Local reading order. The 14 queued videos come first, followed by 13 additional Hunter alignment titles and 10 additional procedure titles. Repeated catalog titles appear once. Video identities and durations were checked against video listings where available."
+  },
+  "entries": [
+    {
+      "positions": [
+        1
+      ],
+      "video_id": "eHG1gDpVpoE",
+      "record": "../videos/youtube-eHG1gDpVpoE.md",
+      "title": "ASE A4 Test Prep #1 - Alignment Angles",
+      "channel": "OldSchoolNoe",
+      "duration": "5:53",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        2
+      ],
+      "video_id": "UjvpfP8wE_s",
+      "record": "../videos/youtube-UjvpfP8wE_s.md",
+      "title": "ASE A4 Test Prep #2 - Tires",
+      "channel": "OldSchoolNoe",
+      "duration": "3:58",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        3
+      ],
+      "video_id": "brgWEHip1_c",
+      "record": "../videos/youtube-brgWEHip1_c.md",
+      "title": "ASE A4 Test Prep #3 - Steering Linkage, Bump Steer, and Memory Steer",
+      "channel": "OldSchoolNoe",
+      "duration": "4:18",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        4
+      ],
+      "video_id": "uSyLmYMX2D0",
+      "record": "../videos/youtube-uSyLmYMX2D0.md",
+      "title": "ASE A4 Test Prep #4 - Front Suspension & Angles Changes",
+      "channel": "OldSchoolNoe",
+      "duration": "5:07",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        5
+      ],
+      "video_id": "bFOy-_jgfnI",
+      "record": "../videos/youtube-bFOy-_jgfnI.md",
+      "title": "3 ASE A4 Topics That Seem Difficult At First",
+      "channel": "OldSchoolNoe",
+      "duration": "4:30",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        6
+      ],
+      "video_id": "8Y-Z63vXg7w",
+      "record": "../videos/youtube-8Y-Z63vXg7w.md",
+      "title": "ASE A4 Suspension & Steering - Test & Study Advice",
+      "channel": "Driver's Therapy",
+      "duration": "8:59",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        7
+      ],
+      "video_id": "ZGjzZG5uOkE",
+      "record": "../videos/youtube-ZGjzZG5uOkE.md",
+      "title": "Steering and Suspension Pop Test",
+      "channel": "McCuistian",
+      "duration": "26:14",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        8
+      ],
+      "video_id": "7OByzAQw2yo",
+      "record": "../videos/youtube-7OByzAQw2yo.md",
+      "title": "ASE A4 steering and suspension (Tire Size)",
+      "channel": "Auto Pro Teacher",
+      "duration": "12:07",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        9
+      ],
+      "video_id": "eUnPiN6aico",
+      "record": "../videos/youtube-eUnPiN6aico.md",
+      "title": "ASE A-4 Steering and Suspension [Easy Study Guide]",
+      "channel": "Master Automotive Training",
+      "duration": "01:54:29",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        10
+      ],
+      "video_id": "gc2blDwAJBk",
+      "record": "../videos/youtube-gc2blDwAJBk.md",
+      "title": "Torque Steer: What it is and how it works.",
+      "channel": "Suspensions Explained",
+      "duration": "19:35",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        11
+      ],
+      "video_id": "yMPR8-MKKEw",
+      "record": "../videos/youtube-yMPR8-MKKEw.md",
+      "title": "Everything You Need to Know About Tires on Your Car, Truck or SUV",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "duration": "29:19",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        12
+      ],
+      "video_id": "NZUgNJjUQLY",
+      "record": "../videos/youtube-NZUgNJjUQLY.md",
+      "title": "Alignment Explained (+ DIY Guide)",
+      "channel": "Donut",
+      "duration": "20:16",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        13
+      ],
+      "video_id": "oAxqgnd26nI",
+      "record": "../videos/youtube-oAxqgnd26nI.md",
+      "title": "How to Measure Caster, Camber, and Toe, at home.  Quick Trick Alignment",
+      "channel": "Fast Monty's Garage",
+      "duration": "16:52",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        14
+      ],
+      "video_id": "qoQwvJnk4Z0",
+      "record": "../videos/youtube-qoQwvJnk4Z0.md",
+      "title": "SAI-Included Angle - Hunter Engineering",
+      "channel": "Hunter Learning Channel",
+      "duration": "0:58",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        15
+      ],
+      "video_id": "zauOjoh7tBI",
+      "record": "../videos/youtube-zauOjoh7tBI.md",
+      "title": "ADAS requires wheel alignment to work properly: What vehicle owners should know",
+      "channel": "Hunter Engineering",
+      "duration": "1:29",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        16
+      ],
+      "video_id": "AlpHRI_SswU",
+      "record": "../videos/youtube-AlpHRI_SswU.md",
+      "title": "ADAS calibration post-alignment: The importance of service providers",
+      "channel": "Hunter Engineering",
+      "duration": "2:09",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        17
+      ],
+      "video_id": "tC1sp2G_Pv4",
+      "record": "../videos/youtube-tC1sp2G_Pv4.md",
+      "title": "Why Do Cars Need Wheel Alignment?",
+      "channel": "Hunter Learning Channel",
+      "duration": "1:20",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        18
+      ],
+      "video_id": "bhnM-wM7Ekc",
+      "record": "../videos/youtube-bhnM-wM7Ekc.md",
+      "title": "Toe Measurement - Hunter Engineering Company",
+      "channel": "Hunter Learning Channel",
+      "duration": "1:20",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        19
+      ],
+      "video_id": "9ViS8CbkfCI",
+      "record": "../videos/youtube-9ViS8CbkfCI.md",
+      "title": "Caster Measurement - Hunter Engineering Company",
+      "channel": "Hunter Learning Channel",
+      "duration": "1:06",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        20
+      ],
+      "video_id": "mJSc_f5jOCs",
+      "record": "../videos/youtube-mJSc_f5jOCs.md",
+      "title": "Camber Measurement - Hunter Engineering",
+      "channel": "Hunter Learning Channel",
+      "duration": "1:00",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        21
+      ],
+      "video_id": "E6If8r6Bdcg",
+      "record": "../videos/youtube-E6If8r6Bdcg.md",
+      "title": "Four Wheel Alignment (Thrustline) - Hunter Engineering",
+      "channel": "Hunter Learning Channel",
+      "duration": "2:17",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        22
+      ],
+      "video_id": "Ti5LDShHaWU",
+      "record": "../videos/youtube-Ti5LDShHaWU.md",
+      "title": "Hunter Collision Alignment - Understanding Advanced Diagnostic Alignment Angles",
+      "channel": "Hunter Learning Channel",
+      "duration": "3:58",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        23
+      ],
+      "video_id": "msSiFC7nDCE",
+      "record": "../videos/youtube-msSiFC7nDCE.md",
+      "title": "Hunter Collision Alignment - Blueprint a Car for the Collision Repair Industry",
+      "channel": "Hunter Learning Channel",
+      "duration": "4:33",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        24
+      ],
+      "video_id": "r2DL-Hwo_EY",
+      "record": "../videos/youtube-r2DL-Hwo_EY.md",
+      "title": "Turning Angle- Hunter Engineering Company",
+      "channel": "Hunter Learning Channel",
+      "duration": "1:48",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        25
+      ],
+      "video_id": "_FW8W_fRfHI",
+      "record": "../videos/youtube-_FW8W_fRfHI.md",
+      "title": "Frame Angle - Hunter Engineering",
+      "channel": "Hunter Learning Channel",
+      "duration": "3:12",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        26
+      ],
+      "video_id": "4cJ18D-r1BY",
+      "record": "../videos/youtube-4cJ18D-r1BY.md",
+      "title": "Dog Tracking - Hunter Engineering",
+      "channel": "Hunter Learning Channel",
+      "duration": "2:21",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        27
+      ],
+      "video_id": "41_cH4WojZA",
+      "record": "../videos/youtube-41_cH4WojZA.md",
+      "title": "What Causes Alignment To Change? - Hunter Engineering",
+      "channel": "Hunter Learning Channel",
+      "duration": "2:16",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        28
+      ],
+      "video_id": "p4nvjnnbTqs",
+      "record": "../videos/youtube-p4nvjnnbTqs.md",
+      "title": "Wheel Alignment Is Not Elective - Hunter Engineering",
+      "channel": "Hunter Learning Channel",
+      "duration": "1:14",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        29
+      ],
+      "video_id": "c7EMoCdp6q4",
+      "record": "../videos/youtube-c7EMoCdp6q4.md",
+      "title": "QuickGrip Adaptor Proper & Secure Mounting",
+      "channel": "Hunter Learning Channel",
+      "duration": "5:14",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        30
+      ],
+      "video_id": "VL7FTYeVY78",
+      "record": "../videos/youtube-VL7FTYeVY78.md",
+      "title": "WinAlign Software - Hunter Engineering Company",
+      "channel": "Hunter Learning Channel",
+      "duration": "8:56",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        31
+      ],
+      "video_id": "ZUkpHBJbJ2M",
+      "record": "../videos/youtube-ZUkpHBJbJ2M.md",
+      "title": "Hunter's WinAlign Spec Update with TPMSpecs",
+      "channel": "Hunter Learning Channel",
+      "duration": "2:07",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        32
+      ],
+      "video_id": "UWWREK7SvRY",
+      "record": "../videos/youtube-UWWREK7SvRY.md",
+      "title": "Doug Woolverton's Two-Minute Drill- Hunter Engineering",
+      "channel": "Hunter Learning Channel",
+      "duration": "5:49",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        33
+      ],
+      "video_id": "faxXdLYg-zA",
+      "record": "../videos/youtube-faxXdLYg-zA.md",
+      "title": "Wheel Alignment for Performance Vehicles - Hunter Engineering",
+      "channel": "Hunter Learning Channel",
+      "duration": "0:54",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        34
+      ],
+      "video_id": "6Lnb7iQ1NJs",
+      "record": "../videos/youtube-6Lnb7iQ1NJs.md",
+      "title": "Performance Wheel Alignment Guidelines - Hunter Engineering",
+      "channel": "Hunter Learning Channel",
+      "duration": "1:08",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        35
+      ],
+      "video_id": "iXpXOWe3ZDo",
+      "record": "../videos/youtube-iXpXOWe3ZDo.md",
+      "title": "WinAlign Tuner Hunter Engineering",
+      "channel": "Hunter Learning Channel",
+      "duration": "7:47",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        36
+      ],
+      "video_id": "h9XYjbP1ax8",
+      "record": "../videos/youtube-h9XYjbP1ax8.md",
+      "title": "Measuring Vehicle Ride Height - Hunter Engineering",
+      "channel": "Hunter Learning Channel",
+      "duration": "1:07",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        37
+      ],
+      "video_id": "0I39xoHdhCs",
+      "record": "../videos/youtube-0I39xoHdhCs.md",
+      "title": "Measuring Bump Steer - Hunter Engineering",
+      "channel": "Hunter Learning Channel",
+      "duration": "1:20",
+      "coverage": "steering",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    }
+  ]
+}

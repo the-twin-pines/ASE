@@ -25,8 +25,7 @@ Use the individually admitted passages:
 [diagnosis notes](history/a7-air-conditioning-diagnosis.md) are preserved byte for
 byte from `a7-heating-air-conditioning@b5e9fd31257cafc27e262751bb72f7703a8e0a26`.
 [The five-video inventory](history/a7-playlist.md) retains the original review
-states. This pass reads those notes; it does not replay videos or review the longer
-Car Wizard cut. Only scoped new passages enter retrieval. Historical pressure
+states. The [five individual reviews](../sources/playlists/youtube-PLsL28no_u_qTQFKF1JANj7Ctqqn5VYHx8.md) now cover the available text for all five YouTube IDs, including the [longer Car Wizard cut](../sources/videos/youtube-bVYUzp8QQ0M.md) and [Wes’s Ram diagnosis](../sources/videos/youtube-wEJ3LiJdy5k.md). Only scoped new passages enter retrieval. Historical pressure
 observations are case observations, not service limits.
 
 Exact charge, oil, refrigerant, current, pressure, flushing and electrical test

@@ -73,7 +73,48 @@ def find(rows ∈ list[dict], key ∈ str, value ∈ str) → dict:
             return row
     return dict()
 
-def validate_transcript(root ∈ Path, source ∈ dict, pass_record ∈ dict, acquisitions ∈ list[dict]) → list[str]:
+def validate_web_text(source ∈ dict, canonical ∈ dict, receipt ∈ dict) → list[str]:
+    # A remote text is fingerprinted at review time. It cannot be read back from git.
+    errors ∈ list[str] ← []
+    identity ∈ str ← field(source, "source_id")
+    video ∈ str ← identity.removeprefix("youtube-")
+    evidence ∈ dict ← canonical.get("text_source", dict())
+    url ∈ str ← field(evidence, "url")
+    allowed ∈ list[str] ← ["https://youtu.be/" + video, "https://www.youtube.com/watch?v=" + video, "https://m.youtube.com/watch?v=" + video, "https://www.youtube.com/shorts/" + video]
+    publisher ∈ str ← field(evidence, "publisher_image")
+    if url.startswith("https://www.1aauto.com/"):
+        images ∈ list[str] ← ["https://content.1aauto.com/180/" + video + ".jpg", "https://i.ytimg.com/vi/" + video + "/maxresdefault.jpg"]
+        matches ∈ bool ← publisher in images
+        if matches == False:
+            errors.append("publisher image identity mismatch " + identity)
+    else:
+        known ∈ bool ← url in allowed
+        if known == False:
+            errors.append("web transcript URL mismatch " + identity)
+    if url != field(receipt, "acquisition_path"):
+        errors.append("web transcript locator mismatch " + identity)
+    if field(receipt, "artifact_sha256") != "":
+        errors.append("web source claims archived bytes " + identity)
+    if field(receipt, "generated") != "unknown":
+        errors.append("unverified web caption generation " + identity)
+    if field(source, "authority") != "web-transcript-qualitative":
+        errors.append("web transcript authority mismatch " + identity)
+    for label in ["caption_sha256", "caption_characters", "language", "pass_state"]:
+        if field(evidence, label) != field(receipt, label):
+            errors.append("web transcript fingerprint mismatch " + label + " " + identity)
+    if count(re.findall("^[0-9a-f]{64}$", field(evidence, "caption_sha256"))) != 1:
+        errors.append("invalid web transcript digest " + identity)
+    if count(re.findall("^[1-9][0-9]*$", field(evidence, "caption_characters"))) != 1:
+        errors.append("invalid web transcript length " + identity)
+    if missing(field(receipt, "language")):
+        errors.append("missing web text language " + identity)
+    if field(receipt, "note") != field(source, "path"):
+        errors.append("web transcript note mismatch " + identity)
+    if field(receipt, "reviewed_at") != field(canonical, "reviewed_at"):
+        errors.append("web transcript date mismatch " + identity)
+    return errors
+
+def validate_transcript(root ∈ Path, source ∈ dict, canonical ∈ dict, pass_record ∈ dict, acquisitions ∈ list[dict]) → list[str]:
     errors ∈ list[str] ← []
     source_id ∈ str ← field(source, "source_id")
     if field(pass_record, "source_id") != source_id:
@@ -86,6 +127,27 @@ def validate_transcript(root ∈ Path, source ∈ dict, pass_record ∈ dict, ac
     if field(pass_record, "pass_state") != expected_pass:
         errors.append("video transcript pass state mismatch " + source_id)
     acquisition ∈ dict ← find(acquisitions, "source_id", source_id)
+    if field(pass_record, "acquisition_ref") == "web-text":
+        if field(acquisition, "state") == "captions-acquired":
+            errors.append("archived caption receipt cannot be replaced " + source_id)
+        errors.extend(validate_web_text(source, canonical, pass_record))
+    else:
+        errors.extend(validate_archived_text(root, source_id, acquisition, pass_record))
+    for label in ["reviewed_at", "basis", "note", "note_sha256", "video_coverage"]:
+        if missing(field(pass_record, label)):
+            errors.append("video transcript missing " + label + " " + source_id)
+    if field(pass_record, "video_coverage") != "not-timed-verified":
+        errors.append("video transcript unsupported timed coverage claim " + source_id)
+    note ∈ str ← field(pass_record, "note")
+    if safe(root, note):
+        if digest(root, note) != field(pass_record, "note_sha256"):
+            errors.append("video transcript review note digest mismatch " + source_id)
+    else:
+        errors.append("video transcript excluded review note " + source_id)
+    return errors
+
+def validate_archived_text(root ∈ Path, source_id ∈ str, acquisition ∈ dict, pass_record ∈ dict) → list[str]:
+    errors ∈ list[str] ← []
     if field(acquisition, "state") != "captions-acquired":
         errors.append("video transcript lacks caption acquisition " + source_id)
     ref ∈ str ← field(pass_record, "acquisition_ref")
@@ -134,23 +196,68 @@ def validate_transcript(root ∈ Path, source ∈ dict, pass_record ∈ dict, ac
     generated ∈ str ← field(captions, "is_generated").lower()
     if generated != field(pass_record, "generated"):
         errors.append("video transcript generation metadata mismatch " + source_id)
-    for label in ["reviewed_at", "basis", "note", "note_sha256", "video_coverage"]:
-        if missing(field(pass_record, label)):
-            errors.append("video transcript missing " + label + " " + source_id)
-    if field(pass_record, "video_coverage") != "not-timed-verified":
-        errors.append("video transcript unsupported timed coverage claim " + source_id)
-    note ∈ str ← field(pass_record, "note")
-    if safe(root, note):
-        if digest(root, note) != field(pass_record, "note_sha256"):
-            errors.append("video transcript review note digest mismatch " + source_id)
-    else:
-        errors.append("video transcript excluded review note " + source_id)
-    if field(pass_record, "video_coverage") != "timed-complete":
-        synthesis ∈ Path ← root.joinpath("engine-repair/synthesis/README.md")
-        synthesis_text ∈ str ← synthesis.read_text()
-        synthesis_blocked ∈ bool ← "status: blocked" in synthesis_text
-        if synthesis_blocked == False:
-            errors.append("unknown timed caption coverage requires blocked synthesis")
+    return errors
+
+def validate_memberships(root ∈ Path, catalog ∈ list[dict]) → list[str]:
+    errors ∈ list[str] ← []
+    manifests ∈ list[Path] ← list(root.joinpath("sources/playlists").glob("youtube-*.json"))
+    for manifest in manifests:
+        group ∈ dict ← json.loads(manifest.read_text())
+        stem ∈ str ← manifest.stem
+        name ∈ str ← manifest.name
+        order ∈ list[str] ← root.joinpath("sources/playlists/raw", stem + ".txt").read_text().splitlines()
+        snapshot ∈ dict ← group.get("snapshot")
+        if str(len(order)) != field(snapshot, "entry_count"):
+            errors.append("URL snapshot length mismatch " + name)
+        entries ∈ list[dict] ← group.get("entries")
+        for entry in entries:
+            video ∈ str ← field(entry, "video_id")
+            source ∈ dict ← find(catalog, "source_id", "youtube-" + video)
+            if field(source, "path") != "sources/videos/youtube-" + video + ".md":
+                errors.append("video catalog path mismatch " + video)
+            if field(entry, "record") != "../videos/youtube-" + video + ".md":
+                errors.append("video manifest link mismatch " + video)
+            positions ∈ list[int] ← entry.get("positions")
+            for position in positions:
+                if position > count(order):
+                    errors.append("position outside snapshot " + video)
+                else:
+                    actual ∈ str ← order.__getitem__(position - 1)
+                    if actual != "https://www.youtube.com/watch?v=" + video:
+                        errors.append("URL snapshot identity mismatch " + video)
+    groups ∈ list[str] ← ["engine-repair", "brakes", "steering", "hvac", "evap", "engine-sensors", "wiring"]
+    for group_name in groups:
+        gate ∈ Path ← root.joinpath(group_name, "synthesis/README.md")
+        exists ∈ bool ← gate.is_file()
+        if exists == False:
+            errors.append("missing synthesis gate " + group_name)
+        else:
+            blocked ∈ bool ← "status: blocked" in gate.read_text()
+            if blocked == False:
+                errors.append("unknown timed caption coverage requires blocked synthesis " + group_name)
+    return errors
+
+def validate_reverse_links(root ∈ Path, canonical ∈ dict) → list[str]:
+    errors ∈ list[str] ← []
+    video ∈ str ← field(canonical, "video_id")
+    memberships ∈ list[dict] ← canonical.get("playlist_memberships")
+    for link in memberships:
+        key ∈ str ← field(link, "playlist_id")
+        if count(re.findall("^[A-Za-z0-9_-]+$", key)) != 1:
+            errors.append("invalid video membership " + video)
+        else:
+            path ∈ Path ← root.joinpath("sources/playlists/youtube-" + key + ".json")
+            available ∈ bool ← path.is_file()
+            if available == False:
+                errors.append("unexpected reverse membership " + video)
+            else:
+                manifest ∈ dict ← json.loads(path.read_text())
+                entries ∈ list[dict] ← manifest.get("entries")
+                item ∈ dict ← find(entries, "video_id", video)
+                if field(item, "positions") != field(link, "positions"):
+                    errors.append("unexpected reverse membership " + video)
+                if field(link, "playlist_title") != field(manifest, "playlist_title"):
+                    errors.append("reverse membership title mismatch " + video)
     return errors
 
 def validate(root ∈ Path) → list[str]:
@@ -161,6 +268,7 @@ def validate(root ∈ Path) → list[str]:
     if atomic_code != 0:
         errors.append("atomic source topology failed: {} {}".format(atomic.stdout, atomic.stderr))
     catalog ∈ list[dict] ← table(root, "sources/catalog.tsv")
+    errors.extend(validate_memberships(root, catalog))
     receipts ∈ list[dict] ← table(root, "sources/reviews.tsv")
     passages ∈ list[dict] ← table(root, "sources/passages.tsv")
     acquisitions ∈ list[dict] ← table(root, "sources/acquisitions.tsv")
@@ -216,14 +324,18 @@ def validate(root ∈ Path) → list[str]:
             metadata_count ∈ int ← len(metadata_matches)
             if metadata_count != 1:
                 errors.append("video canonical metadata missing " + source_id)
+                return errors
             else:
                 canonical ∈ dict ← json.loads(metadata_matches.__getitem__(0))
+                if "youtube-" + field(canonical, "video_id") != source_id:
+                    errors.append("canonical video identity mismatch " + source_id)
+                errors.extend(validate_reverse_links(root, canonical))
                 if field(canonical, "review_status") != status:
                     errors.append("video catalog/canonical review state mismatch " + source_id)
             has_caption_review ∈ bool ← status in ["transcript-reviewed", "partial"]
             if has_caption_review:
                 pass_record ∈ dict ← find(transcript_passes, "source_id", source_id)
-                errors.extend(validate_transcript(root, source, pass_record, acquisitions))
+                errors.extend(validate_transcript(root, source, canonical, pass_record, acquisitions))
             elif status != "metadata-only":
                 errors.append("video review promotion has no inspected pass " + source_id)
             if status != "transcript-reviewed":

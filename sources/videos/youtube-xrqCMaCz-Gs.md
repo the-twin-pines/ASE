@@ -1,5 +1,29 @@
 # Dont make this mistake when you grease you caliper sliding pins | typical mechanic TIP
 
+[Watch on YouTube](https://www.youtube.com/watch?v=xrqCMaCz-Gs) · RB The Mechanic · 2:33
+[Brakes · 158, 168](../playlists/youtube-PLsL28no_u_qSN_m4HWRO7y5S3ebMUksYy.md)
+
+**Transcript reviewed** · [Video text source](https://www.youtube.com/watch?v=xrqCMaCz-Gs) · 2026-12-16
+Timing and images unverified.
+
+## Individual-pass summary
+
+RB compares two lubricated guide pins. The important difference in his demonstration is the lump of grease on one pin’s end. He predicts it will occupy the remaining space in the bore and stop that pin short.
+
+## Diagnostic trace
+
+If the grease cannot escape as the pin enters, one end of the caliper could run out of slide travel before the other. He links that asymmetry to pad taper.
+
+## Transferable lessons
+
+A pin can move easily over the first part of its stroke yet fail near the bottom. Compare both usable strokes and account for bore geometry, vent paths, sleeves and boot seating before assigning the cause.
+
+## Verification notes
+
+The presenter predicts an amount of lost motion without reporting a measured comparison or later wear. The argument requires trapped lubricant. It does not establish a universal quantity or product. Both playlist positions reference this same demonstration.
+
+[RB The Mechanic · Brakes 158 and 168](https://www.youtube.com/watch?v=xrqCMaCz-Gs). Read the available transcript on 2026-12-16. Sequence follows the text. Images, timing and any omitted speech remain unverified.
+
 ## Source metadata
 
 ```json
@@ -18,9 +42,9 @@
     "disc-brakes-calipers-pads"
   ],
   "relevance_status": "active",
-  "review_status": "metadata-only",
-  "review_basis": null,
-  "reviewed_at": null,
+  "review_status": "transcript-reviewed",
+  "review_basis": "YouTube text for this video ID · entire available text read · images and timed completeness unverified",
+  "reviewed_at": "2026-12-16",
   "playlist_memberships": [
     {
       "playlist_id": "PLsL28no_u_qSN_m4HWRO7y5S3ebMUksYy",
@@ -36,26 +60,13 @@
     "repository": "the-twin-pines/ASE",
     "commit": "803ccc4589cac6429072c0198db8f6545cebc581",
     "merged_at": "2026-09-05"
+  },
+  "text_source": {
+    "url": "https://www.youtube.com/watch?v=xrqCMaCz-Gs",
+    "caption_sha256": "f1d94a3c1887cc82950d3286d1af21a7a4470f4df49165c8392bf147980e6772",
+    "caption_characters": 2490,
+    "language": "en",
+    "pass_state": "full-acquired-text-reviewed"
   }
 }
 ```
-
-## Review state
-
-The `review_status` field in the source metadata is authoritative. This import created the record as `metadata-only`.
-
-## Individual-pass summary
-
-_Not yet written. This record currently contains playlist metadata only. Do not infer the video's content from its title._
-
-## Diagnostic trace
-
-_Not available until the video or a complete transcript is reviewed._
-
-## Transferable lessons
-
-_Not available until review._
-
-## Verification notes
-
-_Record vehicle-specific claims, disputed claims, omissions, and service-information checks here during review._

@@ -1,5 +1,27 @@
 # Car or truck pulling to one side but front end is fine. Tips to identify brake or suspension issue
 
+[Watch on YouTube](https://www.youtube.com/watch?v=aU37qVvg_Ow) · 1A Auto: Repair Tips & Secrets Only Mechanics Know · 15:08
+[Brakes · 104](../playlists/youtube-PLsL28no_u_qSN_m4HWRO7y5S3ebMUksYy.md)
+
+**Transcript reviewed** · [Video text source](https://youtu.be/aU37qVvg_Ow) · 2026-12-16
+A5 parking brake and A4 pull · Timing and images unverified.
+
+## Individual-pass summary
+
+The truck pulls left even with the pedal released. Len has to steer right to compensate. Behind a rear disc he finds the parking brake still applying the shoes. This case belongs in both brake drag and steering diagnosis.
+
+## Diagnostic trace
+
+A little front-end movement and a clunk are audible in the account. The presenter finds no compelling steering cause and compares wheel drag. One rear wheel resists. The bleeder passes fluid and that caliper’s pads move in the bracket. He then switches to a **different bench caliper** with a damaged boot, reluctant pistons, a seized guide and wedge-worn pads. Back at the truck, freeing the parking lever lets the disc turn. Under it, the actuator remains spread and a shoe stands out.
+
+## Transferable lessons
+
+Preserve the change in resistance with lever movement. It ties the drag to the parking mechanism more closely than a gravity trickle tests hose return flow. Keep the bench defects off the truck’s fault list.
+
+## Verification notes
+
+Cable versus pivot seizure and the source of the oily debris remain unresolved. The presenter plans to order parts. No repeat drive establishes that the pull disappeared. Front play remains unquantified and no alignment adjustment follows.
+
 ## Source metadata
 
 ```json
@@ -18,9 +40,9 @@
     "mixed-brake-suspension"
   ],
   "relevance_status": "boundary-review",
-  "review_status": "metadata-only",
-  "review_basis": null,
-  "reviewed_at": null,
+  "review_status": "transcript-reviewed",
+  "review_basis": "YouTube text for this video ID · entire available text read · images and timed completeness unverified",
+  "reviewed_at": "2026-12-16",
   "playlist_memberships": [
     {
       "playlist_id": "PLsL28no_u_qSN_m4HWRO7y5S3ebMUksYy",
@@ -35,28 +57,14 @@
     "repository": "the-twin-pines/ASE",
     "commit": "803ccc4589cac6429072c0198db8f6545cebc581",
     "merged_at": "2026-09-05"
-  }
+  },
+  "text_source": {
+    "url": "https://youtu.be/aU37qVvg_Ow",
+    "caption_sha256": "f53788c7dce6129f9d4df722334a6109529d1dc27943b971c03d6ff1f367dbf5",
+    "caption_characters": 17521,
+    "language": "en",
+    "pass_state": "full-acquired-text-reviewed"
+  },
+  "review_relevance": "A5 parking brake and A4 pull"
 }
 ```
-
-## Review state
-
-The `review_status` field in the source metadata is authoritative. This import created the record as `metadata-only`.
-
-The playlist placement is preserved, but this video's relevance to the named coverage bucket must be decided from the video itself, not from its title.
-
-## Individual-pass summary
-
-_Not yet written. This record currently contains playlist metadata only. Do not infer the video's content from its title._
-
-## Diagnostic trace
-
-_Not available until the video or a complete transcript is reviewed._
-
-## Transferable lessons
-
-_Not available until review._
-
-## Verification notes
-
-_Record vehicle-specific claims, disputed claims, omissions, and service-information checks here during review._

@@ -1,0 +1,133 @@
+{
+  "source_kind": "playlist",
+  "platform": "youtube",
+  "playlist_id": "PLsL28no_u_qQvCgxKmKAV_ePgJonY7mks",
+  "playlist_title": "EVAP leak",
+  "url": "https://www.youtube.com/playlist?list=PLsL28no_u_qQvCgxKmKAV_ePgJonY7mks",
+  "snapshot": {
+    "entry_count": 9,
+    "unique_video_count": 9,
+    "metadata_commit": "2a77f8de864f3f8905c59a50d3e28690fe27e10d",
+    "source_path": "sources/evap/playlist.md",
+    "scope": "One set of nine videos. The two supplied exports described the same playlist."
+  },
+  "entries": [
+    {
+      "positions": [
+        1
+      ],
+      "video_id": "LYifnstYsx4",
+      "record": "../videos/youtube-LYifnstYsx4.md",
+      "title": "Diagnosis + Understanding EVAP Systems (SBQM Full Video)",
+      "channel": "Schrodingers Box",
+      "duration": "18:22",
+      "coverage": "evap",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        2
+      ],
+      "video_id": "Tf8mTAQEmPU",
+      "record": "../videos/youtube-Tf8mTAQEmPU.md",
+      "title": "Check Engine Code Says EVAP? How to Diagnose EVAP System Problems and Leaks",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "duration": "4:22",
+      "coverage": "evap",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        3
+      ],
+      "video_id": "C45DS38SXe8",
+      "record": "../videos/youtube-C45DS38SXe8.md",
+      "title": "I Found The EVAP Leak",
+      "channel": "Brilliant Auto Care",
+      "duration": "0:59",
+      "coverage": "evap",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        4
+      ],
+      "video_id": "5rQelbINjTQ",
+      "record": "../videos/youtube-5rQelbINjTQ.md",
+      "title": "How To Test Evap Purge Valve is Good or Bad (No Tools Needed)",
+      "channel": "HVAC Mechanic",
+      "duration": "2:52",
+      "coverage": "evap",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        5
+      ],
+      "video_id": "Vz7B26ODZG4",
+      "record": "../videos/youtube-Vz7B26ODZG4.md",
+      "title": "How to Test an EVAP Purge Valve with a 9 Volt Battery",
+      "channel": "HVAC Mechanic",
+      "duration": "2:13",
+      "coverage": "evap",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        6
+      ],
+      "video_id": "p9wRD_Dwt8g",
+      "record": "../videos/youtube-p9wRD_Dwt8g.md",
+      "title": "Symptoms and Diagnosis of a Bad Evap Vent Valve Solenoid - List of Codes Included",
+      "channel": "Ratchets And Wrenches",
+      "duration": "9:07",
+      "coverage": "evap",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        7
+      ],
+      "video_id": "dUi9HsnyBk4",
+      "record": "../videos/youtube-dUi9HsnyBk4.md",
+      "title": "P0456 Mechanic Pro Tip EVAP Leaks how to properly check it before spending $ replacing Gas cap",
+      "channel": "NaptownTuner",
+      "duration": "1:00",
+      "coverage": "evap",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        8
+      ],
+      "video_id": "HfsE2QdAQWs",
+      "record": "../videos/youtube-HfsE2QdAQWs.md",
+      "title": "3 ways to find an EVAP Leak! Did you know any of these?",
+      "channel": "Revit Auto",
+      "duration": "0:21",
+      "coverage": "evap",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        9
+      ],
+      "video_id": "MUdQ3CfHgfU",
+      "record": "../videos/youtube-MUdQ3CfHgfU.md",
+      "title": "How to Replace Fuel Tank Filler Neck 01-05 Honda Civic",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "duration": "7:06",
+      "coverage": "evap",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    }
+  ]
+}
