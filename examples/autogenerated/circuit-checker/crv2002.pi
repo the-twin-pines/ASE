@@ -114,16 +114,32 @@ def assess(extra_ideal_observations ∈ list[tuple[str, str, str, str]]) → tup
     return circuit.diagnose(nodes, states, unknown_states, supply, loads, faults, observations)
 
 
-def compare_ideal_tests(survivors ∈ list[str], already_accessible ∈ list[str]) → list[tuple[str, int, int]]:
+def remaining_ideal_tests(survivors ∈ list[str], already_accessible ∈ list[str], completed ∈ list[str], unavailable_access ∈ list[str]) → tuple[list[str], dict[str, dict[str, list[str]]], list[tuple[str, int, int]]]:
+    # Access restrictions do not refute faults. Retain the outcome buckets
+    # even when no remaining query separates any pair.
+    partitions ∈ dict[str, dict[str, list[str]]] ← {}
     comparisons ∈ list[tuple[str, int, int]] ← []
     for name in ["fuse23_ideal_output", "controller_ideal_output", "motor_ideal_feed"]:
+        excluded ∈ bool ← name in completed
+        for requirement in test_access[name]:
+            if requirement in unavailable_access:
+                excluded ← True
+        if excluded:
+            continue
         partition ∈ dict[str, list[str]] ← circuit.partition_test(
             states, unknown_states, supply, loads, faults, survivors, test_queries[name]
         )
+        partitions[name] ← partition
         cost ∈ int ← circuit.marginal_cost(test_access[name], already_accessible, access_costs, 1)
         separated ∈ int ← circuit.separated_pairs(partition)
         comparisons.append((name, cost, separated))
-    return comparisons
+    return survivors, partitions, comparisons
+
+
+def compare_ideal_tests(survivors ∈ list[str], already_accessible ∈ list[str]) → list[tuple[str, int, int]]:
+    completed ∈ list[str] ← []
+    unavailable ∈ list[str] ← []
+    return remaining_ideal_tests(survivors, already_accessible, completed, unavailable)[2]
 
 
 def fuse_lamp_interpretation(outcome ∈ str) → str:

@@ -187,6 +187,20 @@ def main() → dict[str, object]:
         ("controller_ideal_output", 4, 6),
         ("motor_ideal_feed", 9, 6)
     ], "Cheap #23 output test distinguishes fuse without door; costly motor proxy is dominated")
+    tied ∈ list[str] ← ["mechanism_blocked:driver", "motor_unavailable:driver"]
+    completed ∈ list[str] ← ["fuse23_ideal_output"]
+    unavailable ∈ list[str] ← ["door_cavity"]
+    choices_left ∈ tuple[list[str], dict[str, dict[str, list[str]]], list[tuple[str, int, int]]] ← crv2002.remaining_ideal_tests(tied, no_access, completed, unavailable)
+    check(choices_left[0] == tied, "Indistinguishable alternatives must both remain")
+    check(choices_left[2] == [("controller_ideal_output", 4, 0)], "Exclude completed tests and inaccessible observations")
+    check(choices_left[1]["controller_ideal_output"] == {"positive": tied}, "The pair agrees at the available point")
+    check(len(circuit.pareto_tests(choices_left[2])) == 0, "Avoid proposing a test that cannot distinguish the pair")
+    blocked ∈ list[str] ← ["door_trim"]
+    none_left ∈ tuple[list[str], dict[str, dict[str, list[str]]], list[tuple[str, int, int]]] ← crv2002.remaining_ideal_tests(tied, no_access, completed, blocked)
+    check(none_left[0] == tied and len(none_left[1]) == 0 and len(none_left[2]) == 0, "Exhausted access does not select a cause")
+    missing_query ∈ tuple[str, str, str] ← ("unspecified", "motion", "driver")
+    unmodeled ∈ dict[str, list[str]] ← circuit.partition_test(states, unknown_states, supply, loads, faults, result[0], missing_query)
+    check(unmodeled == {"unknown": result[0]}, "Unmodeled connectivity is not agreement on a known outcome")
     ideal_pareto ∈ list[str] ← circuit.pareto_tests(crv_scores)
     check(ideal_pareto == ["controller_ideal_output", "fuse23_ideal_output"], "Access-aware ideal comparison")
     # The latter ideal test is NOT executable on the Honda until a connector
