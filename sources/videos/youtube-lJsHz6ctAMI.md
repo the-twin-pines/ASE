@@ -1,5 +1,27 @@
 # How to Stop Brake Pad Knocking or Rattling Noise in the Calipers
 
+[Watch on YouTube](https://www.youtube.com/watch?v=lJsHz6ctAMI) · Auto Reviews · 2:32
+[Brakes · 5](../playlists/youtube-PLsL28no_u_qSN_m4HWRO7y5S3ebMUksYy.md)
+
+**Transcript reviewed** · [Video text source](https://www.youtube.com/watch?v=lJsHz6ctAMI) · 2026-12-16
+Timing and images unverified.
+
+## Individual-pass summary
+
+A jingle over potholes leads to the brake pads. The presenter proposes checking whether clamping the pads quiets the noise and finds that they can knock against the bracket.
+
+## Diagnostic trace
+
+With the old spring the pads have play. Removing it leaves them conspicuously mobile. The replacement looks much the same as the original, yet the play disappears when it is installed.
+
+## Transferable lessons
+
+Braking changes the loading of loose hardware. A change in noise under that condition can direct inspection to the brake before a suspension teardown. Check pad fit and bracket wear as well as the spring.
+
+## Verification notes
+
+The direct result is tighter pad seating. The transcript does not document a repeat trip over the same bumps or a measurement of spring tension.
+
 ## Source metadata
 
 ```json
@@ -18,9 +40,9 @@
     "rotors-runout-bedding-noise"
   ],
   "relevance_status": "active",
-  "review_status": "metadata-only",
-  "review_basis": null,
-  "reviewed_at": null,
+  "review_status": "transcript-reviewed",
+  "review_basis": "YouTube text for this video ID · entire available text read · images and timed completeness unverified",
+  "reviewed_at": "2026-12-16",
   "playlist_memberships": [
     {
       "playlist_id": "PLsL28no_u_qSN_m4HWRO7y5S3ebMUksYy",
@@ -35,26 +57,13 @@
     "repository": "the-twin-pines/ASE",
     "commit": "803ccc4589cac6429072c0198db8f6545cebc581",
     "merged_at": "2026-09-05"
+  },
+  "text_source": {
+    "url": "https://www.youtube.com/watch?v=lJsHz6ctAMI",
+    "caption_sha256": "bf35a09e8fccd36223a0dc77e57f3a4122b620ae27373f448d856bca268a4cd9",
+    "caption_characters": 2374,
+    "language": "en",
+    "pass_state": "full-acquired-text-reviewed"
   }
 }
 ```
-
-## Review state
-
-The `review_status` field in the source metadata is authoritative. This import created the record as `metadata-only`.
-
-## Individual-pass summary
-
-_Not yet written. This record currently contains playlist metadata only. Do not infer the video's content from its title._
-
-## Diagnostic trace
-
-_Not available until the video or a complete transcript is reviewed._
-
-## Transferable lessons
-
-_Not available until review._
-
-## Verification notes
-
-_Record vehicle-specific claims, disputed claims, omissions, and service-information checks here during review._

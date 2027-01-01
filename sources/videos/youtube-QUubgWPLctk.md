@@ -1,5 +1,27 @@
 # Carburetor Rebuilding Trick For Beginners
 
+[Watch on YouTube](https://www.youtube.com/watch?v=QUubgWPLctk) · Uncle Tony's Garage · 3:18
+[ASE ENGINES A1 · 11](../playlists/youtube-PLsL28no_u_qTMnCGZzthq88dzpxOuThHm.md)
+
+**Transcript reviewed** · [Archived caption provenance](../transcript-reviews.tsv) · 2026-12-16
+A8 carburetion · Timing and images unverified.
+
+## Individual-pass summary
+
+A long-stored carburetor provides the example. The narrator argues that the smallest idle passages can retain hardened deposits even after the exposed parts look clean and the larger passages pass air.
+
+## Diagnostic trace
+
+He contrasts the primary metering block in his Holley example with the booster bodies on the AFB-type design. On a second block he describes a low-speed drilling hidden below a factory plug that meets the main jet passage. He cannot expose it during the demonstration. The claim that this particular passage is blocked therefore remains a hypothesis.
+
+## Transferable lessons
+
+If the complaint is concentrated at idle, map the actual low-speed route for that model. A flow check through a neighboring passage may bypass the suspected restriction. Record which two points the check connects and whether the maker’s process establishes flow between them.
+
+## Verification notes
+
+The captions garble model names. No controlled flow comparison, engine idle result or confirmed blockage is reported. A wire can alter a calibrated orifice. The proposed probing, plug removal and improvised resealing are excluded. Use the carburetor maker’s procedure.
+
 ## Source metadata
 
 ```json
@@ -19,8 +41,8 @@
   ],
   "relevance_status": "boundary-review",
   "review_status": "transcript-reviewed",
-  "review_basis": "stored caption text individually reviewed; pinned e051201d29f6f0993d1541173d57aed305449ac3; visual/timed coverage unverified",
-  "reviewed_at": "2026-10-12",
+  "review_basis": "Full stored text reread at e051201d29f6f0993d1541173d57aed305449ac3. No timed or visual verification.",
+  "reviewed_at": "2026-12-16",
   "playlist_memberships": [
     {
       "playlist_id": "PLsL28no_u_qTMnCGZzthq88dzpxOuThHm",
@@ -35,29 +57,7 @@
     "repository": "the-twin-pines/ASE",
     "commit": "803ccc4589cac6429072c0198db8f6545cebc581",
     "merged_at": "2026-09-05"
-  }
+  },
+  "review_relevance": "A8 carburetion"
 }
 ```
-
-## Review state
-
-Full acquired caption text reviewed; original-video timed coverage and visuals remain unverified.
-
-See [the individual pass receipt](../transcript-reviews.tsv) and
-[review boundaries](../reviewed/a1-caption-pass.md). Original playlist metadata is preserved.
-
-## Individual-pass summary
-
-A stored carburetor is discussed as a case where small idle passages can remain obstructed after general cleaning. The narrator proposes invasive passage and plug work.
-
-## Diagnostic trace
-
-Storage deposits → suspected idle-circuit restriction; no measured repair outcome.
-
-## Transferable lessons
-
-Exterior cleanliness does not establish passage flow.
-
-## Verification notes
-
-The wire-bristle, plug-removal and improvised sealing methods are not approved procedures. Passage damage and contamination remain risks; use the carburetor maker's process.

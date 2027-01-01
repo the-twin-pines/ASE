@@ -6,12 +6,9 @@
 - [Atomic video records](../sources/videos/)
 - [Source architecture](../SOURCE_ARCHITECTURE.md)
 
-The playlist has 26 unique video records. Seven remain `boundary-review` because their titles suggest substantial overlap with other ASE areas. No playlist synthesis is active until the individual passes and relevance decisions are complete.
+All 26 entries now have individual notes. Twenty-four have complete readings of the available text. The [engine history](../sources/videos/youtube-qyVHzJ40JqM.md) and [block identification](../sources/videos/youtube-CWuOrHAEr-k.md) tracks remain partial. The [October review](../sources/reviewed/a1-caption-pass.md) documents the original 14 tracks. All were revisited. Overlap with other subjects is recorded separately from the original playlist flags.
 
-The [individual caption pass](../sources/reviewed/a1-caption-pass.md) reads all
-fourteen stored tracks: thirteen full acquired-text reviews, one partial review,
-and twelve videos admitted only through scoped passages. The other twelve A1
-videos still lack acquired captions. Timed coverage and visuals are unverified.
+Start with [the K3500’s successive complaints](../sources/videos/youtube-s4moCCh2zDE.md), [a controlled comparison of piston heights](../sources/videos/youtube-gemBQAsdfkc.md) or [an apparent rear main seal leak](../sources/videos/youtube-3uvc5v4ssJM.md).
 
 Useful passages cover [part inspection](../sources/passages/engine-part-condition.md),
 [piston-entry resistance](../sources/passages/piston-entry-resistance.md),

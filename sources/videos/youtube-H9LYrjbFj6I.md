@@ -1,5 +1,31 @@
 # Piston Rings: Types, Gapping, Prep And Break-In For The Home Engine Builder
 
+[Watch on YouTube](https://www.youtube.com/watch?v=H9LYrjbFj6I) · Uncle Tony's Garage · 29:41
+[ASE ENGINES A1 · 16](../playlists/youtube-PLsL28no_u_qTMnCGZzthq88dzpxOuThHm.md)
+
+**Transcript reviewed** · [Archived caption provenance](../transcript-reviews.tsv) · 2026-12-16
+Timing and images unverified.
+
+## Individual-pass summary
+
+The presenter pairs a moly-faced ring with a finer bore finish for a naturally aspirated rebuild. He separates three fit questions. Will the ring ends have room as the ring heats, can the ring move in its groove, and does the assembled piston move through its intended bore?
+
+## Diagnostic trace
+
+He squares a loose ring in the cylinder with a bare piston and tries a feeler gauge at the joint. The fit is close to his target, perhaps slightly looser. Too little space could let the heated ends meet and buckle the ring. He distinguishes taking off a burr from cutting a large bevel that widens the opening near the face.
+
+A sample piston then reveals varying play as the same ring is checked around its groove. He rejects that piston. He describes how deposits behind a ring can restrict motion and obstruct the path by which combustion pressure helps load it against the bore. A satisfactory end gap would miss both defects.
+
+On assembly he looks for overlapped oil-expander ends, the relationship of the rails to the expander joint and a faint directional mark on the second ring. He compares the incremental effort of turning the crank as pistons are added. A sudden increase implicates the latest assembly.
+
+## Transferable lessons
+
+Preserve ring, groove, piston and cylinder identity together. Record the measurement position and intended operating load. A future change in combustion loading can change the ring maker’s requirements even if the engine initially runs without boost.
+
+## Verification notes
+
+The captions garble several material names and dimensions. No universal gap multiplier, oil-rail exemption, orientation shortcut, lubricant or seating interval follows. The suggested break-in regimens lack comparative results. Glowing exhaust or rising temperature cannot be dismissed as routine ring seating. The example supplies no measured running seal or durability result.
+
 ## Source metadata
 
 ```json
@@ -19,8 +45,8 @@
   ],
   "relevance_status": "active",
   "review_status": "transcript-reviewed",
-  "review_basis": "stored caption text individually reviewed; pinned e051201d29f6f0993d1541173d57aed305449ac3; visual/timed coverage unverified",
-  "reviewed_at": "2026-10-12",
+  "review_basis": "Full stored text reread at e051201d29f6f0993d1541173d57aed305449ac3. No timed or visual verification.",
+  "reviewed_at": "2026-12-16",
   "playlist_memberships": [
     {
       "playlist_id": "PLsL28no_u_qTMnCGZzthq88dzpxOuThHm",
@@ -38,26 +64,3 @@
   }
 }
 ```
-
-## Review state
-
-Full acquired caption text reviewed; original-video timed coverage and visuals remain unverified.
-
-See [the individual pass receipt](../transcript-reviews.tsv) and
-[review boundaries](../reviewed/a1-caption-pass.md). Original playlist metadata is preserved.
-
-## Individual-pass summary
-
-Ring selection is tied to piston/application, bore finish and end gap. The narrator squares a ring in its intended bore and discusses matching the assembly.
-
-## Diagnostic trace
-
-Application → ring/finish compatibility → gap measurement → assembly.
-
-## Transferable lessons
-
-Gap belongs to a particular ring and bore.
-
-## Verification notes
-
-Generic multipliers, oil-rail exemptions, lubricant choices and break-in times are unapproved. Glowing exhaust or rising temperature is not accepted as harmless break-in.

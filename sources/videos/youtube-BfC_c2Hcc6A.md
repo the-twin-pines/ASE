@@ -1,5 +1,29 @@
 # How to machine drum brakes.
 
+[Watch on YouTube](https://www.youtube.com/watch?v=BfC_c2Hcc6A) · Way of the Wrench · 16:02
+[Brakes · 100](../playlists/youtube-PLsL28no_u_qSN_m4HWRO7y5S3ebMUksYy.md)
+
+**Transcript reviewed** · [Video text source](https://youtu.be/BfC_c2Hcc6A) · 2026-12-16
+Timing and images unverified.
+
+## Individual-pass summary
+
+Way of the Wrench begins with the largest inside diameter before committing to the lathe. He describes centering and supporting the drum, then a way to distinguish setup error from a high spot on the part. He hears intermittent contact, finds an incomplete cut on the opposite side, and later reports a smooth track after additional passes.
+
+## Diagnostic trace
+
+On remounting at a different angular position on the arbor, where does first contact occur relative to a mark on the drum? If the contact follows the fixture around the drum, investigate seating and centering. If it follows the part, measure the drum itself. A visual absence of gross wobble is a weaker check.
+
+## Transferable lessons
+
+A5. A smooth cut can be eccentric to the hub used in the vehicle. A clean track can also be too large to reuse. Verify the permitted refinish diameter independently from any discard marking and measure the final part.
+
+## Verification notes
+
+He describes the indexing check but refers elsewhere for its demonstration. Several cuts occur off camera. No final measured diameter, mounted runout or verified cure of a pulsation is given. Machine settings do not transfer.
+
+[Source](https://youtu.be/BfC_c2Hcc6A). Individual text pass only. Visuals and timing unverified.
+
 ## Source metadata
 
 ```json
@@ -18,9 +42,9 @@
     "drum-parking-brakes"
   ],
   "relevance_status": "active",
-  "review_status": "metadata-only",
-  "review_basis": null,
-  "reviewed_at": null,
+  "review_status": "transcript-reviewed",
+  "review_basis": "YouTube text for this video ID · entire available text read · images and timed completeness unverified",
+  "reviewed_at": "2026-12-16",
   "playlist_memberships": [
     {
       "playlist_id": "PLsL28no_u_qSN_m4HWRO7y5S3ebMUksYy",
@@ -35,26 +59,13 @@
     "repository": "the-twin-pines/ASE",
     "commit": "803ccc4589cac6429072c0198db8f6545cebc581",
     "merged_at": "2026-09-05"
+  },
+  "text_source": {
+    "url": "https://youtu.be/BfC_c2Hcc6A",
+    "caption_sha256": "a4ba6430a28ff4e5b21bb564134971d69ddb38bfd2c6c89456680ac0718262d6",
+    "caption_characters": 15995,
+    "language": "en",
+    "pass_state": "full-acquired-text-reviewed"
   }
 }
 ```
-
-## Review state
-
-The `review_status` field in the source metadata is authoritative. This import created the record as `metadata-only`.
-
-## Individual-pass summary
-
-_Not yet written. This record currently contains playlist metadata only. Do not infer the video's content from its title._
-
-## Diagnostic trace
-
-_Not available until the video or a complete transcript is reviewed._
-
-## Transferable lessons
-
-_Not available until review._
-
-## Verification notes
-
-_Record vehicle-specific claims, disputed claims, omissions, and service-information checks here during review._

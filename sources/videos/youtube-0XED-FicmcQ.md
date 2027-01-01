@@ -1,5 +1,27 @@
 # Brakes: machining a brake drum
 
+[Watch on YouTube](https://www.youtube.com/watch?v=0XED-FicmcQ) · mygarage · 21:55
+[Brakes · 26](../playlists/youtube-PLsL28no_u_qSN_m4HWRO7y5S3ebMUksYy.md)
+
+**Transcript reviewed** · [Video text source](https://youtu.be/0XED-FicmcQ) · 2026-12-16
+Timing and images unverified.
+
+## Individual-pass summary
+
+The instructor explicitly reserves this drum for demonstration. The transcribed diameter and his rejection decision do not reconcile. He proceeds to show how the mounting setup can introduce apparent wobble.
+
+## Diagnostic trace
+
+A small cone drops through the pilot. He chooses another that engages partway, cleans the locating surfaces and aligns the opposing adapter teeth to avoid bending the thin web. He checks rotation before cutting, discusses vibration from overhang and uses a damping band. After inspecting the first pass for full contact he goes to a slower finish pass sooner than his opening plan suggested.
+
+## Transferable lessons
+
+If wobble follows a bad setup, the lathe can machine that error into the drum. Repeat the mounting check before removing stock. Uneven contact and chatter call for different checks of the centering surfaces and of vibration.
+
+## Verification notes
+
+The reported endpoint is a continuous cut. A fresh surface gives no final diameter or assurance of concentricity on the vehicle. The captioned numbers, machine settings and hand-finishing demonstration are excluded from procedure guidance.
+
 ## Source metadata
 
 ```json
@@ -18,9 +40,9 @@
     "drum-parking-brakes"
   ],
   "relevance_status": "active",
-  "review_status": "metadata-only",
-  "review_basis": null,
-  "reviewed_at": null,
+  "review_status": "transcript-reviewed",
+  "review_basis": "YouTube text for this video ID · entire available text read · images and timed completeness unverified",
+  "reviewed_at": "2026-12-16",
   "playlist_memberships": [
     {
       "playlist_id": "PLsL28no_u_qSN_m4HWRO7y5S3ebMUksYy",
@@ -35,26 +57,13 @@
     "repository": "the-twin-pines/ASE",
     "commit": "803ccc4589cac6429072c0198db8f6545cebc581",
     "merged_at": "2026-09-05"
+  },
+  "text_source": {
+    "url": "https://youtu.be/0XED-FicmcQ",
+    "caption_sha256": "257bc398c2ddcc6fa3f2320da931184dc2f5bee1ac481aaa0711f267ca691e52",
+    "caption_characters": 13878,
+    "language": "en",
+    "pass_state": "full-acquired-text-reviewed"
   }
 }
 ```
-
-## Review state
-
-The `review_status` field in the source metadata is authoritative. This import created the record as `metadata-only`.
-
-## Individual-pass summary
-
-_Not yet written. This record currently contains playlist metadata only. Do not infer the video's content from its title._
-
-## Diagnostic trace
-
-_Not available until the video or a complete transcript is reviewed._
-
-## Transferable lessons
-
-_Not available until review._
-
-## Verification notes
-
-_Record vehicle-specific claims, disputed claims, omissions, and service-information checks here during review._

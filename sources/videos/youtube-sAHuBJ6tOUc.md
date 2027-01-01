@@ -1,5 +1,27 @@
 # The Wonder Of Positive Crankcase Ventilation
 
+[Watch on YouTube](https://www.youtube.com/watch?v=sAHuBJ6tOUc) · Uncle Tony's Garage · 11:48
+[ASE ENGINES A1 · 25](../playlists/youtube-PLsL28no_u_qTMnCGZzthq88dzpxOuThHm.md)
+
+**Transcript reviewed** · [Archived caption provenance](../transcript-reviews.tsv) · 2026-12-16
+Timing and images unverified.
+
+## Individual-pass summary
+
+The presenters use an older Mercury engine to explain why a road-draft tube can move vapors while the car is traveling but do little in slow traffic. They contrast the source of that suction with the manifold connection on a conventional positive crankcase ventilation system.
+
+## Diagnostic trace
+
+Air flowing past the cut end of the road-draft tube creates a low-pressure region. When vehicle speed falls, the speakers associate weaker extraction with retained blow-by, condensation and sludge. In the PCV example, fresh air enters through a breather connected to the air cleaner. Manifold pressure below crankcase pressure drives flow out through the valve, allowing ventilation at idle. They then discuss separate racing arrangements using a pump or exhaust flow to evacuate the crankcase.
+
+## Transferable lessons
+
+Identify the inlet, internal flow path and outlet before blaming the valve. A source of suction at one hose alone cannot establish exchange through the crankcase if the fresh-air side is blocked. Record operating conditions when comparing pressure or flow. Road speed and intake manifold pressure are different driving conditions.
+
+## Verification notes
+
+No case includes a pressure reading, flow measurement, disassembled restriction or post-repair comparison. Sludge alone cannot establish a ventilation fault. The claimed historical lifespans, sole credit to PCV, added airflow and power anecdotes are unsupported by the demonstration. Routing and allowable pressures are application-specific.
+
 ## Source metadata
 
 ```json
@@ -19,8 +41,8 @@
   ],
   "relevance_status": "active",
   "review_status": "transcript-reviewed",
-  "review_basis": "stored caption text individually reviewed; pinned e051201d29f6f0993d1541173d57aed305449ac3; visual/timed coverage unverified",
-  "reviewed_at": "2026-10-12",
+  "review_basis": "Full stored text reread at e051201d29f6f0993d1541173d57aed305449ac3. No timed or visual verification.",
+  "reviewed_at": "2026-12-16",
   "playlist_memberships": [
     {
       "playlist_id": "PLsL28no_u_qTMnCGZzthq88dzpxOuThHm",
@@ -38,26 +60,3 @@
   }
 }
 ```
-
-## Review state
-
-Full acquired caption text reviewed; original-video timed coverage and visuals remain unverified.
-
-See [the individual pass receipt](../transcript-reviews.tsv) and
-[review boundaries](../reviewed/a1-caption-pass.md). Original playlist metadata is preserved.
-
-## Individual-pass summary
-
-The discussion contrasts a road-draft tube with fresh-air entry and a manifold-vacuum PCV path for crankcase vapors.
-
-## Diagnostic trace
-
-Architecture explanation; no quantified flow diagnosis or repaired vehicle.
-
-## Transferable lessons
-
-Trace the intended inlet and outlet before treating blow-by or sludge as a diagnosis.
-
-## Verification notes
-
-Historical mileage, horsepower and sole-cause longevity claims are not adopted. PCV designs and operating-pressure limits are vehicle-specific.

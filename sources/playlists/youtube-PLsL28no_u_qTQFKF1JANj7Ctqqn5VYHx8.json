@@ -1,0 +1,81 @@
+{
+  "source_kind": "playlist",
+  "platform": "youtube",
+  "playlist_id": "PLsL28no_u_qTQFKF1JANj7Ctqqn5VYHx8",
+  "playlist_title": "ASE A7 (air conditioning)",
+  "url": "https://www.youtube.com/playlist?list=PLsL28no_u_qTQFKF1JANj7Ctqqn5VYHx8",
+  "snapshot": {
+    "entry_count": 5,
+    "unique_video_count": 5,
+    "metadata_commit": "b5e9fd31257cafc27e262751bb72f7703a8e0a26",
+    "source_path": "sources/a7-playlist.md",
+    "scope": "The five IDs and durations follow the supplied snapshot. The shorter repost of the Car Wizard demonstration is historical evidence only."
+  },
+  "entries": [
+    {
+      "positions": [
+        1
+      ],
+      "video_id": "a6WvffP_t4M",
+      "record": "../videos/youtube-a6WvffP_t4M.md",
+      "title": "Constant AC Problems in Your Car or Truck? Here's How to Take Care of the Entire System Yourself!",
+      "channel": "1A Auto",
+      "duration": "3:38",
+      "coverage": "hvac",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        2
+      ],
+      "video_id": "4p4uODHrnCg",
+      "record": "../videos/youtube-4p4uODHrnCg.md",
+      "title": "Why You Should Not Recharge Your Truck or Car's A/C Yourself",
+      "channel": "1A Auto",
+      "duration": "4:25",
+      "coverage": "hvac",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        3
+      ],
+      "video_id": "hhN-y0wfeds",
+      "record": "../videos/youtube-hhN-y0wfeds.md",
+      "title": "3 ASE A7 Topics That Seem Difficult At First",
+      "channel": "OldSchoolNoe",
+      "duration": "5:42",
+      "coverage": "hvac",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        4
+      ],
+      "video_id": "bVYUzp8QQ0M",
+      "record": "../videos/youtube-bVYUzp8QQ0M.md",
+      "title": "AC not working!!! The CAR WIZARD shows how to easily isolate the problem",
+      "channel": "Car Wizard",
+      "duration": "18:56",
+      "coverage": "hvac",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        5
+      ],
+      "video_id": "wEJ3LiJdy5k",
+      "record": "../videos/youtube-wEJ3LiJdy5k.md",
+      "title": "Another Shop Fixed It, Now It's More Broken",
+      "channel": "Watch Wes Work",
+      "duration": "11:07",
+      "coverage": "hvac",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    }
+  ]
+}

@@ -1,5 +1,27 @@
 # Weak Acceleration? Rough Idle? Diagnose a Car or Truck Throttle Body! #shorts
 
+[Watch on YouTube](https://www.youtube.com/watch?v=lv9YjOHAh_0) · 1A Auto: Repair Tips & Secrets Only Mechanics Know · 0:59
+[ASE ENGINES A1 · 17](../playlists/youtube-PLsL28no_u_qTMnCGZzthq88dzpxOuThHm.md)
+
+**Transcript reviewed** · [Archived caption provenance](../transcript-reviews.tsv) · 2026-12-16
+A8 throttle response · Timing and images unverified.
+
+## Individual-pass summary
+
+After describing weak acceleration and irregular idle, the presenter moves to a bench with several throttle bodies. He turns one around. The deposits he describes on the back would have been easy to miss from the inlet.
+
+## Diagnostic trace
+
+His proposed mechanism is resistance to opening as the plate moves past the deposits. The short does not establish which bench unit came from the symptomatic vehicle or show a measured delay. It offers no separate account of how the idle complaint was reproduced.
+
+## Transferable lessons
+
+Record the location of deposits relative to the moving edge. For the acceleration complaint, the discriminating observation would be whether plate motion actually lags the request as the symptom occurs. For idle, record the operating condition and whether the air path is restricted near closure.
+
+## Verification notes
+
+No response comparison, cleaning result or repeat of the original complaint is supplied. The longer video is outside this review. No electronic throttle movement, cleaning or relearn procedure is authorized by the short.
+
 ## Source metadata
 
 ```json
@@ -19,8 +41,8 @@
   ],
   "relevance_status": "boundary-review",
   "review_status": "transcript-reviewed",
-  "review_basis": "stored caption text individually reviewed; pinned e051201d29f6f0993d1541173d57aed305449ac3; visual/timed coverage unverified",
-  "reviewed_at": "2026-10-12",
+  "review_basis": "Full stored text reread at e051201d29f6f0993d1541173d57aed305449ac3. No timed or visual verification.",
+  "reviewed_at": "2026-12-16",
   "playlist_memberships": [
     {
       "playlist_id": "PLsL28no_u_qTMnCGZzthq88dzpxOuThHm",
@@ -35,29 +57,7 @@
     "repository": "the-twin-pines/ASE",
     "commit": "803ccc4589cac6429072c0198db8f6545cebc581",
     "merged_at": "2026-09-05"
-  }
+  },
+  "review_relevance": "A8 throttle response"
 }
 ```
-
-## Review state
-
-Full acquired caption text reviewed; original-video timed coverage and visuals remain unverified.
-
-See [the individual pass receipt](../transcript-reviews.tsv) and
-[review boundaries](../reviewed/a1-caption-pass.md). Original playlist metadata is preserved.
-
-## Individual-pass summary
-
-The short attributes weak acceleration or rough idle to deposits at the back of a throttle body and refers viewers to a longer video.
-
-## Diagnostic trace
-
-Symptom → deposit observation; no complete diagnostic ladder or repair confirmation.
-
-## Transferable lessons
-
-Inspect both sides rather than relying on the visible face.
-
-## Verification notes
-
-Deposits do not establish causation. No forced electronic-throttle movement, cleaning or relearn procedure is authorized; the longer video was not reviewed.

@@ -30,10 +30,37 @@ def rejected(root ∈ Path, expected ∈ str) → None:
     require(found, "negative mutation rejected: " + expected)
     shutil.rmtree(root.parent)
 
+def reject_web_change(root ∈ Path, video ∈ str, change ∈ dict, expected ∈ str) → None:
+    bad ∈ Path ← copy_fixture(root)
+    rows ∈ list[dict] ← ase.table(bad, "sources/transcript-reviews.tsv")
+    receipt ∈ dict ← ase.find(rows, "source_id", "youtube-" + video)
+    receipt.update(change)
+    ase.save_table(bad, "sources/transcript-reviews.tsv", transcript_fields, rows)
+    rejected(bad, expected)
+
+def check_web_reviews(root ∈ Path) → None:
+    reject_web_change(root, "mW3Uqqi61BM", dict(acquisition_path="https://youtu.be/qsozrTXfHoc"), "web transcript locator mismatch")
+    reject_web_change(root, "GDUODN1Obt8", dict(caption_sha256="0" * 64), "web transcript fingerprint mismatch")
+    reject_web_change(root, "utqUOWRP2Ic", dict(pass_state="full-acquired-text-reviewed"), "video transcript pass state mismatch")
+    reject_web_change(root, "wEJ3LiJdy5k", dict(video_coverage="timed-complete"), "unsupported timed coverage claim")
+    reject_web_change(root, "Q0N-f7J36HE", dict(acquisition_ref="web-text"), "archived caption receipt cannot be replaced")
+    bad ∈ Path ← copy_fixture(root)
+    snapshot ∈ Path ← bad.joinpath("sources/playlists/raw/youtube-local-a4.txt")
+    snapshot.write_text(snapshot.read_text().replace("eHG1gDpVpoE", "UjvpfP8wE_s"))
+    rejected(bad, "URL snapshot identity mismatch")
+    bad ∈ Path ← copy_fixture(root)
+    note ∈ Path ← bad.joinpath("sources/videos/youtube-GDUODN1Obt8.md")
+    note.write_text(note.read_text().replace('"playlist_memberships": [', '"playlist_memberships": [{"playlist_id":"local-a4","positions":[2]},'))
+    rejected(bad, "unexpected reverse membership")
+    bad ∈ Path ← copy_fixture(root)
+    bad.joinpath("hvac/synthesis/README.md").write_text("status: complete")
+    rejected(bad, "unknown timed caption coverage requires blocked synthesis hvac")
+
 def run(root ∈ Path) → None:
     original ∈ list[str] ← ase.validate(root)
     original_count ∈ int ← ase.count(original)
     require(original_count == 0, "unmutated source admission")
+    check_web_reviews(root)
     bad ∈ Path ← copy_fixture(root)
     passes ∈ list[dict] ← ase.table(bad, "sources/transcript-reviews.tsv")
     kept ∈ list[dict] ← []

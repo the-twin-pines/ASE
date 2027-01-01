@@ -1,0 +1,94 @@
+{
+  "source_kind": "local-collection",
+  "platform": "youtube",
+  "playlist_id": "local-sensors",
+  "playlist_title": "Engine sensors and communication",
+  "url": null,
+  "snapshot": {
+    "entry_count": 6,
+    "unique_video_count": 6,
+    "metadata_commit": "d69208c8af0d5ff9b81b10fa78aee28e51e944ad",
+    "source_path": "sources/urls.txt",
+    "scope": "Local order preserves the six control and communication videos separated from the mixed Brakes II list. Original mixed-list positions are unknown."
+  },
+  "entries": [
+    {
+      "positions": [
+        1
+      ],
+      "video_id": "_wx7ZumykMc",
+      "record": "../videos/youtube-_wx7ZumykMc.md",
+      "title": "Faulty Crankshaft Position Sensor? – How to Test and fix!",
+      "channel": "ECU TESTING",
+      "duration": "8:27",
+      "coverage": "engine-sensors",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        2
+      ],
+      "video_id": "Y3aoD5BMxQw",
+      "record": "../videos/youtube-Y3aoD5BMxQw.md",
+      "title": "How To Diagnose A Faulty ECU With No Communication",
+      "channel": "ECU TESTING",
+      "duration": "6:50",
+      "coverage": "engine-sensors",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        3
+      ],
+      "video_id": "cOQq5tyJeH4",
+      "record": "../videos/youtube-cOQq5tyJeH4.md",
+      "title": "Mastering MAF Sensors: Decoding P0101 & P0102 Codes!",
+      "channel": "ECU TESTING",
+      "duration": "10:22",
+      "coverage": "engine-sensors",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        4
+      ],
+      "video_id": "fZMNzKpCGfc",
+      "record": "../videos/youtube-fZMNzKpCGfc.md",
+      "title": "Explained! CAN BUS Diagnosis – How to Troubleshoot Faults.",
+      "channel": "ECU TESTING",
+      "duration": "11:49",
+      "coverage": "engine-sensors",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        5
+      ],
+      "video_id": "YnKnHO9Jflk",
+      "record": "../videos/youtube-YnKnHO9Jflk.md",
+      "title": "Bad throttle position sensor symptoms – P0121 P0122",
+      "channel": "ECU TESTING",
+      "duration": "14:16",
+      "coverage": "engine-sensors",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        6
+      ],
+      "video_id": "ow4_4jSFzCQ",
+      "record": "../videos/youtube-ow4_4jSFzCQ.md",
+      "title": "How to Diagnose a MAP Sensor – P0106, P0107, P0108 Made Simple",
+      "channel": "ECU TESTING",
+      "duration": "13:24",
+      "coverage": "engine-sensors",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    }
+  ]
+}

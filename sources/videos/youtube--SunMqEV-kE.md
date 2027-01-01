@@ -1,5 +1,27 @@
 # One Man, On The Floor Transmission Install- So Easy Even An Old, Crippled Guy Can Do It
 
+[Watch on YouTube](https://www.youtube.com/watch?v=-SunMqEV-kE) · Uncle Tony's Garage · 9:06
+[ASE ENGINES A1 · 21](../playlists/youtube-PLsL28no_u_qTMnCGZzthq88dzpxOuThHm.md)
+
+**Text read · outside scope** · [Archived caption provenance](../transcript-reviews.tsv) · 2026-12-16
+exclude · Transmission handling only · Timing and images unverified.
+
+## Individual-pass summary
+
+The Charger transmission was already installed when the presenter decided to film. He substitutes a spare 727 on the shop floor to explain a handling problem he encountered working alone.
+
+## Diagnostic trace
+
+He separates getting a transmission under a vehicle from getting a support underneath it in limited headroom. He describes the change in angle needed to meet the engine and the possibility of the torque converter moving relative to the case while the unit is tilted. The demonstration ends at the point where he imagines moving toward the engine.
+
+## Transferable lessons
+
+Keep the simulated setup separate from the earlier job. The ability to maneuver a loose transmission says nothing about whether the converter remained seated, the bellhousing aligned or the pump engaged on the actual Charger.
+
+## Verification notes
+
+No load rating, restraint, vehicle support, installed clearance or functional test is established. Improvised supports and restraints, weight estimates and a generic count of converter engagement steps are excluded. This record remains ineligible for retrieval.
+
 ## Source metadata
 
 ```json
@@ -19,8 +41,8 @@
   ],
   "relevance_status": "boundary-review",
   "review_status": "transcript-reviewed",
-  "review_basis": "stored caption text individually reviewed; pinned e051201d29f6f0993d1541173d57aed305449ac3; visual/timed coverage unverified",
-  "reviewed_at": "2026-10-12",
+  "review_basis": "Full stored text reread at e051201d29f6f0993d1541173d57aed305449ac3. No timed or visual verification.",
+  "reviewed_at": "2026-12-16",
   "playlist_memberships": [
     {
       "playlist_id": "PLsL28no_u_qTMnCGZzthq88dzpxOuThHm",
@@ -35,29 +57,7 @@
     "repository": "the-twin-pines/ASE",
     "commit": "803ccc4589cac6429072c0198db8f6545cebc581",
     "merged_at": "2026-09-05"
-  }
+  },
+  "review_relevance": "exclude · Transmission handling only"
 }
 ```
-
-## Review state
-
-Full acquired caption text reviewed; original-video timed coverage and visuals remain unverified.
-
-See [the individual pass receipt](../transcript-reviews.tsv) and
-[review boundaries](../reviewed/a1-caption-pass.md). Original playlist metadata is preserved.
-
-## Individual-pass summary
-
-The narrator demonstrates an improvised solo transmission-support method and retaining an automatic transmission's converter during maneuvering.
-
-## Diagnostic trace
-
-Demonstration only, not a diagnosed failure or verified installation.
-
-## Transferable lessons
-
-Converter seating and stable support are separate concerns.
-
-## Verification notes
-
-Support/load ratings and vehicle lifting were not verified. No lifting recipe, scrap-wood method, weight figure or universal converter-seating count enters retrieval.

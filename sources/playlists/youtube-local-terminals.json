@@ -1,0 +1,185 @@
+{
+  "source_kind": "local-collection",
+  "platform": "youtube",
+  "playlist_id": "local-terminals",
+  "playlist_title": "Wire terminals",
+  "url": null,
+  "snapshot": {
+    "entry_count": 13,
+    "unique_video_count": 13,
+    "metadata_commit": "7ef90a69c16100cd16d5fd10e7fd856cf3bbf039",
+    "source_path": "sources/explorist-life-wire-terminals.md",
+    "scope": "Local order matches the 13 supplied titles to episode numbers and channel. The titles advertise a 14-part series. No fourteenth entry was supplied. These are mobile and marine wiring demonstrations. Check the actual automotive application separately."
+  },
+  "entries": [
+    {
+      "positions": [
+        1
+      ],
+      "video_id": "USg32xCfmuY",
+      "record": "../videos/youtube-USg32xCfmuY.md",
+      "title": "Wire Terminals 101 -  Wire Terminal Basics | Ep: 1/14",
+      "channel": "EXPLORIST life Mobile Marine & Off-Grid Electrical",
+      "duration": "10:52",
+      "coverage": "wiring",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        2
+      ],
+      "video_id": "bK-ZYGc20qY",
+      "record": "../videos/youtube-bK-ZYGc20qY.md",
+      "title": "Wire Cutting 101 -  Wire Terminal Basics | Ep: 2/14",
+      "channel": "EXPLORIST life Mobile Marine & Off-Grid Electrical",
+      "duration": "4:06",
+      "coverage": "wiring",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        3
+      ],
+      "video_id": "1Ijx3fS_JfI",
+      "record": "../videos/youtube-1Ijx3fS_JfI.md",
+      "title": "Wire Stripping 101 -  Wire Terminal Basics | Ep: 3/14",
+      "channel": "EXPLORIST life Mobile Marine & Off-Grid Electrical",
+      "duration": "8:28",
+      "coverage": "wiring",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        4
+      ],
+      "video_id": "8lUJTBWlR-E",
+      "record": "../videos/youtube-8lUJTBWlR-E.md",
+      "title": "Heat Shrink 101 - Wire Terminal Basics | Ep: 4/14",
+      "channel": "EXPLORIST life Mobile Marine & Off-Grid Electrical",
+      "duration": "4:23",
+      "coverage": "wiring",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        5
+      ],
+      "video_id": "bN3CGCQlEZo",
+      "record": "../videos/youtube-bN3CGCQlEZo.md",
+      "title": "Wire Lug Crimping 101 - Wire Terminal Basics | Ep: 5/14",
+      "channel": "EXPLORIST life Mobile Marine & Off-Grid Electrical",
+      "duration": "6:32",
+      "coverage": "wiring",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        6
+      ],
+      "video_id": "TqiaEhPA3AA",
+      "record": "../videos/youtube-TqiaEhPA3AA.md",
+      "title": "Ring Terminal Crimping  - Wire Terminal Basics | Ep: 6/14",
+      "channel": "EXPLORIST life Mobile Marine & Off-Grid Electrical",
+      "duration": "6:40",
+      "coverage": "wiring",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        7
+      ],
+      "video_id": "OaI5qtxF8TQ",
+      "record": "../videos/youtube-OaI5qtxF8TQ.md",
+      "title": "PV Connector Crimping 101 - Wire Terminal Basics | Ep: 7/14",
+      "channel": "EXPLORIST life Mobile Marine & Off-Grid Electrical",
+      "duration": "7:37",
+      "coverage": "wiring",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        8
+      ],
+      "video_id": "YndGRisuMD8",
+      "record": "../videos/youtube-YndGRisuMD8.md",
+      "title": "Anderson Connector Crimping 101 - Wire Terminal Basics | Ep: 8/14",
+      "channel": "EXPLORIST life Mobile Marine & Off-Grid Electrical",
+      "duration": "6:28",
+      "coverage": "wiring",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        9
+      ],
+      "video_id": "dVcigKE29d4",
+      "record": "../videos/youtube-dVcigKE29d4.md",
+      "title": "Ferrules 101 - Wire Terminal Basics | Ep: 9/14",
+      "channel": "EXPLORIST life Mobile Marine & Off-Grid Electrical",
+      "duration": "8:29",
+      "coverage": "wiring",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        10
+      ],
+      "video_id": "RRkezSPMrno",
+      "record": "../videos/youtube-RRkezSPMrno.md",
+      "title": "Splicing Wire 101 - Wire Terminal Basics | Ep: 10/14",
+      "channel": "EXPLORIST life Mobile Marine & Off-Grid Electrical",
+      "duration": "9:10",
+      "coverage": "wiring",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        11
+      ],
+      "video_id": "ke30uEcaU6c",
+      "record": "../videos/youtube-ke30uEcaU6c.md",
+      "title": "Wire Management 101 - Wire Terminal Basics | Ep: 11/14",
+      "channel": "EXPLORIST life Mobile Marine & Off-Grid Electrical",
+      "duration": "4:05",
+      "coverage": "wiring",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        12
+      ],
+      "video_id": "McVAQWL7Uwc",
+      "record": "../videos/youtube-McVAQWL7Uwc.md",
+      "title": "Victron Multiplus Spring Terminals 101 | Wire Terminal Basics | E: 12/14",
+      "channel": "EXPLORIST life Mobile Marine & Off-Grid Electrical",
+      "duration": "2:59",
+      "coverage": "wiring",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    },
+    {
+      "positions": [
+        13
+      ],
+      "video_id": "2cuxT-fKhCc",
+      "record": "../videos/youtube-2cuxT-fKhCc.md",
+      "title": "Electrical Tools 101 - Wire Terminal Basics | Ep: 13/14",
+      "channel": "EXPLORIST life Mobile Marine & Off-Grid Electrical",
+      "duration": "4:58",
+      "coverage": "wiring",
+      "title_based_topic_hints": [],
+      "relevance_status": "active"
+    }
+  ]
+}

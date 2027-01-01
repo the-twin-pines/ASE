@@ -1,47 +1,52 @@
 # Automotive diagnosis corpus
 
-The aim is better vehicle diagnosis and explanation. ASE categories are coverage
-buckets, not exam-prep content or proof of repair quality.
+[Browse by symptom](sources/diagnosis.md) · [Video index](sources/README.md) · [Remaining gaps](sources/gaps.md)
 
-Main combines [A4 measurement integrity](notes/), [steering](steering/),
-[wheel disturbance](steering/wheel-disturbance.md), [HVAC diagnosis](hvac/), partial
-[brake reviews](brakes/sources/reviewed/), and [atomic sources](sources/).
-Only explicitly reviewed, digested [passages](sources/passages.tsv) enter retrieval.
-Of 195 canonical videos, 181 remain metadata-only, 13 have an individual stored-
-transcript review and one has a partial review. Acquisition alone is not review;
-raw captions are not republished. Timed original-video coverage remains unverified.
+A customer comes back with the same brake pulsation after several sets of
+rotors. The mechanic finds nearly as much side-to-side movement at the bare
+hub as at the disc. In [the Versa case](sources/videos/youtube-mW3Uqqi61BM.md)
+you can follow the measurement, the unit mix-up and what still needs a retest.
 
-| Bucket | Current scope |
-| --- | --- |
-| A1 | [Individual caption reviews and diagnostic passages](engine-repair/); synthesis blocked |
-| A4 | Preserved measurement notes; seven steering traces; vibration/pull discriminators |
-| A5 | [Case](brakes/cases/001-long-pedal-hot-wheel.md), partial Ram Man reviews, scoped companion mechanisms; synthesis blocked |
-| A2/A3/A6/A8/A9 | Empty/placeholder branches; no mature coverage claim |
-| A7 | [Historical HVAC cases](hvac/history/); five admitted HVAC passages; scoped DENSO guidance |
+For each source, the notes separate the complaint and observations from
+the editor’s interpretation. A planned repair stays open until the source
+reports an outcome. The ASE categories are for finding cases.
 
-Source branches: [A1](https://github.com/the-twin-pines/ASE/tree/a1-engine-repair),
-[A4](https://github.com/the-twin-pines/ASE/tree/a4-suspension-steering),
-[A5](https://github.com/the-twin-pines/ASE/tree/a5-brakes),
-[EVAP](https://github.com/the-twin-pines/ASE/tree/large-evap-leak),
-[engine sensors](https://github.com/the-twin-pines/ASE/tree/engine-sensors).
+| Source list | Distinct IDs | Text read | Partial text | Missing text |
+| --- | ---: | ---: | ---: | ---: |
+| [ASE ENGINES A1](sources/playlists/youtube-PLsL28no_u_qTMnCGZzthq88dzpxOuThHm.md) | 26 | 24 | 2 | 0 |
+| [A4 alignment and steering](sources/playlists/youtube-local-a4.md) | 37 | 33 | 1 | 3 |
+| [Brakes](sources/playlists/youtube-PLsL28no_u_qSN_m4HWRO7y5S3ebMUksYy.md) | 169 | 151 | 6 | 12 |
+| [Brakes II](sources/playlists/youtube-PLsL28no_u_qSEQWhJ4Sbk_yRyNcTgPDyL.md) | 39 | 36 | 1 | 2 |
+| [ASE A7 (air conditioning)](sources/playlists/youtube-PLsL28no_u_qTQFKF1JANj7Ctqqn5VYHx8.md) | 5 | 5 | 0 | 0 |
+| [EVAP leak](sources/playlists/youtube-PLsL28no_u_qQvCgxKmKAV_ePgJonY7mks.md) | 9 | 8 | 1 | 0 |
+| [Engine sensors and communication](sources/playlists/youtube-local-sensors.md) | 6 | 6 | 0 | 0 |
+| [Wire terminals](sources/playlists/youtube-local-terminals.md) | 13 | 13 | 0 | 0 |
+| **All lists, deduplicated** | **287** | **259** | **11** | **17** |
 
-Retain source → inspected content → scoped diagnostic inference, observations in
-order, competing hypotheses, the next discriminating test and remaining unknowns.
-Titles are acquisition hints. Synthetic traces are plans, not confirmed repairs.
-Exact limits, fluids, torque and column procedures use [the spec gate](specifications/).
-The Dakota torque conflict remains unresolved.
+**Text read** means someone read all the available transcript. No claim of
+continuous video playback or complete capture of speech and images follows.
+The two brake lists share 17 IDs. Their union has 191 videos, with 170 full
+text readings, seven partial readings and 14 still missing text.
+[Ram Man](brakes/ram-man.md) links all 18 entries across both lists.
 
-The [HVAC/wheel expansion](reports/hvac-wheel-expansion.md) adds four source scopes
-and seven passages. The [A1 caption pass](reports/a1-caption-review.md) adds thirteen
-passages, twelve eligible video scopes and two maker-text scopes. This branch has
-twenty-eight admitted scopes and thirty-two passages. Historical A7 notes are
-preserved; fresh video playback and visual review are not claimed.
+## Other diagnostic work
 
-[Architecture](SOURCE_ARCHITECTURE.md), [reconciliation](reports/reconciliation.md),
-and [experiment](tests/retrieval-experiment.md) state the boundaries. Tests, archives
-and acquisition work are excluded. Model comparison is BLOCKED/NOT_RUN.
+- [A1 engine repair](engine-repair/) and [the A/C field cases](hvac/)
+- [Steering](steering/), [measurement validity](notes/alignment-measurement-validity.md) and [wheel disturbance](steering/wheel-disturbance.md)
+- [Brakes](brakes/) and [the hot wheel case](brakes/cases/001-long-pedal-hot-wheel.md)
+- [Transmission, drivetrain, electrical, performance and diesel notes](diagnostic-notes/)
 
-Verification: `ithon examples/autogenerated/source-authority/ase.pi --verify`, using
-the pinned checked Ithon runner described in the attempt record. CI checks the
-actual PR head. The unchanged source validator and three A4 Python scripts remain
-existing migration debt; no new maintained Python source is added.
+## Source use
+
+The [retrieval index](sources/passages.tsv) contains 68 individually scoped
+passages. The [December review](reports/video-review.md) documents the 36 new
+passages, limits of the evidence and lookup tests. The full video notes,
+unreviewed material and raw captions stay out of automated answers.
+[Service specifications](specifications/) require separate verification.
+The Dakota torque conflict remains open.
+
+See [source architecture](SOURCE_ARCHITECTURE.md) and the
+[retrieval experiment](tests/retrieval-experiment.md).
+Run `ithon examples/autogenerated/source-authority/ase.pi --verify` with the
+[pinned checked runner](examples/autogenerated/source-authority/attempt.md)
+and a checkout that includes the original A1 acquisition and A4 git objects.

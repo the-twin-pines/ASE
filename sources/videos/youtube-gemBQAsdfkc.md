@@ -1,5 +1,29 @@
 # Blueprinting For The Home Engine Builder - How To Get The Most From The Parts You Already Have
 
+[Watch on YouTube](https://www.youtube.com/watch?v=gemBQAsdfkc) · Uncle Tony's Garage · 13:51
+[ASE ENGINES A1 · 2](../playlists/youtube-PLsL28no_u_qTMnCGZzthq88dzpxOuThHm.md)
+
+**Transcript reviewed** · [Video text source](https://youtu.be/gemBQAsdfkc) · 2026-12-16
+Timing and images unverified.
+
+## Individual-pass summary
+
+For a 383 with pistons from one year and closed-chamber heads from another, Tony needs the actual crown positions before choosing a gasket. Two assemblies in the very same cylinder at top dead center put one crown above the deck and the other below. He repeats that comparison for all eight, then moves one reference assembly among positions and reports front-to-rear differences on both banks.
+
+## Diagnostic trace
+
+The first test holds the bore and crank position fixed. The spread follows the moving assemblies, without identifying the piston or rod separately. The second holds the assembly fixed. Any residual spread can include crank throw, deck geometry and how top dead center and piston rock were handled. Tony allocates the assemblies to offset some of the difference. The final combinations still require measurement.
+
+## Transferable lessons
+
+A1 mock-up. Compare many parts in one location, then one part in many locations. Keep the readings by location instead of averaging away the closest approach. A separate anecdote makes the cost of a marginal clearance concrete. He found a witness groove in a modified slant-six pickup tube after judging the rod clearance sufficient at rest.
+
+## Verification notes
+
+The proposed chamber registration check is future work in this account. No finished clearances, gasket choice, loaded motion or final engine result confirmed.
+
+[Source](https://youtu.be/gemBQAsdfkc). Individual text pass only. Visuals and timing unverified.
+
 ## Source metadata
 
 ```json
@@ -18,9 +42,9 @@
     "inspection-measurement-blueprinting"
   ],
   "relevance_status": "active",
-  "review_status": "metadata-only",
-  "review_basis": null,
-  "reviewed_at": null,
+  "review_status": "transcript-reviewed",
+  "review_basis": "YouTube text for this video ID · entire available text read · images and timed completeness unverified",
+  "reviewed_at": "2026-12-16",
   "playlist_memberships": [
     {
       "playlist_id": "PLsL28no_u_qTMnCGZzthq88dzpxOuThHm",
@@ -35,26 +59,13 @@
     "repository": "the-twin-pines/ASE",
     "commit": "803ccc4589cac6429072c0198db8f6545cebc581",
     "merged_at": "2026-09-05"
+  },
+  "text_source": {
+    "url": "https://youtu.be/gemBQAsdfkc",
+    "caption_sha256": "37d91418392ab380cbdb71f580a1df19b6f52788480dc9186a7477bf38ef5f9d",
+    "caption_characters": 13579,
+    "language": "en",
+    "pass_state": "full-acquired-text-reviewed"
   }
 }
 ```
-
-## Review state
-
-The `review_status` field in the source metadata is authoritative. This import created the record as `metadata-only`.
-
-## Individual-pass summary
-
-_Not yet written. This record currently contains playlist metadata only. Do not infer the video's content from its title._
-
-## Diagnostic trace
-
-_Not available until the video or a complete transcript is reviewed._
-
-## Transferable lessons
-
-_Not available until review._
-
-## Verification notes
-
-_Record vehicle-specific claims, disputed claims, omissions, and service-information checks here during review._
